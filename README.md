@@ -2,6 +2,8 @@
 
 极简零依赖的 Google Trends 热点词 + 竞品 Sitemap 新增内页聚合看板。纯 Python 标准库 + 单文件 HTML，同时支持 **本地读写模式** 与 **静态只读部署模式**。
 
+在线预览：https://neoxue-ai.github.io/radar-dashboard/
+
 ## 特性
 
 - **双模块独立页面**：左侧边栏切换 `Trends` 与 `Sitemap`，互不干扰。
