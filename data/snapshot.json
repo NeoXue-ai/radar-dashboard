@@ -1,6 +1,6 @@
 {
   "mode": "static",
-  "exported_at": "2026-12-28 20:05",
+  "exported_at": "2026-12-28 20:33",
   "trends": {
     "latest_date": "2026-12-28",
     "dates": [
@@ -3248,12 +3248,12 @@
     }
   },
   "sitemap": {
-    "last_run": "2026-12-28 19:55",
-    "sites_count": 2,
-    "sites_total_configured": 2,
-    "ok_sites": 2,
+    "last_run": "2026-12-28 20:33",
+    "sites_count": 10,
+    "sites_total_configured": 10,
+    "ok_sites": 10,
     "err_sites": 0,
-    "total_seen": 36922,
+    "total_seen": 55854,
     "rows": [
       {
         "site": "media.io",
@@ -3305,15 +3305,79 @@
         "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-28 19:55"
+        "last_run": "2026-12-28 20:33"
+      },
+      {
+        "site": "domoai.app",
+        "count": 124,
+        "new": 0,
+        "status": "ok",
+        "error": "",
+        "last_run": "2026-12-28 20:33"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "count": 10122,
+        "new": 0,
+        "status": "ok",
+        "error": "",
+        "last_run": "2026-12-28 20:33"
+      },
+      {
+        "site": "goenhance.ai",
+        "count": 1360,
+        "new": 0,
+        "status": "ok",
+        "error": "",
+        "last_run": "2026-12-28 20:33"
+      },
+      {
+        "site": "kling.ai",
+        "count": 635,
+        "new": 0,
+        "status": "ok",
+        "error": "",
+        "last_run": "2026-12-28 20:33"
+      },
+      {
+        "site": "magichour.ai",
+        "count": 2108,
+        "new": 0,
+        "status": "ok",
+        "error": "",
+        "last_run": "2026-12-28 20:33"
       },
       {
         "site": "media.io",
         "count": 8691,
-        "new": 6,
+        "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-28 19:55"
+        "last_run": "2026-12-28 20:33"
+      },
+      {
+        "site": "openart.ai",
+        "count": 2071,
+        "new": 0,
+        "status": "ok",
+        "error": "",
+        "last_run": "2026-12-28 20:33"
+      },
+      {
+        "site": "pollo.ai",
+        "count": 2302,
+        "new": 0,
+        "status": "ok",
+        "error": "",
+        "last_run": "2026-12-28 20:33"
+      },
+      {
+        "site": "viggle.ai",
+        "count": 210,
+        "new": 0,
+        "status": "ok",
+        "error": "",
+        "last_run": "2026-12-28 20:33"
       }
     ]
   },
@@ -3335,6 +3399,70 @@
         "shard_match": "",
         "include_path": "",
         "exclude_path": ""
+      },
+      {
+        "sitemap": "https://openart.ai/sitemap_index.xml",
+        "name": "openart.ai",
+        "enabled": true,
+        "shard_match": "-en-",
+        "include_path": "",
+        "exclude_path": ""
+      },
+      {
+        "sitemap": "https://dreamina.capcut.com/sitemap.xml",
+        "name": "dreamina.capcut.com",
+        "enabled": true,
+        "shard_match": "/default/",
+        "include_path": "",
+        "exclude_path": ""
+      },
+      {
+        "sitemap": "https://magichour.ai/sitemap-index.xml",
+        "name": "magichour.ai",
+        "enabled": true,
+        "shard_match": "/(?:tools|models|templates|meme-templates|blog|alternatives|compare)/sitemap\\.xml$",
+        "include_path": "",
+        "exclude_path": ""
+      },
+      {
+        "sitemap": "https://pollo.ai/sitemap.xml",
+        "name": "pollo.ai",
+        "enabled": true,
+        "shard_match": "",
+        "include_path": "",
+        "exclude_path": "^/(?:ar|da|de|es|fr|id|it|ja|ko|nb|nl|pl|pt|ru|th|tr|tw|zh)(?:/|$)"
+      },
+      {
+        "sitemap": "https://www.goenhance.ai/sitemap.xml",
+        "name": "goenhance.ai",
+        "enabled": true,
+        "shard_match": "",
+        "include_path": "",
+        "exclude_path": "^/(?:ar|de|es|fr|id|it|ja|ko|pl|pt|zh|zhHant)(?:/|$)"
+      },
+      {
+        "sitemap": "https://www.domoai.app/scenario-templates-sitemap.xml",
+        "name": "domoai.app",
+        "enabled": true,
+        "shard_match": "",
+        "include_path": "^/scenarios/",
+        "exclude_path": ""
+      },
+      {
+        "sitemap": "https://kling.ai/sitemap.xml",
+        "name": "kling.ai",
+        "enabled": true,
+        "shard_match": "/(?:sitemap-(?:blog|feature|release)\\.xml|topics/sitemap\\.xml)$",
+        "include_path": "",
+        "exclude_path": "^/(?:ar|de|es|fil|fr|hi|id|it|ja|ko|ms|nl|pl|pt|ru|th|tr|uk|vi)(?:/|$)"
+      },
+      {
+        "sitemap": "https://viggle.ai/sitemap.xml",
+        "name": "viggle.ai",
+        "enabled": true,
+        "shard_match": "",
+        "include_path": "",
+        "exclude_path": "^/zh-CN(?:/|$)"
       }
     ]
   }
