@@ -38,6 +38,7 @@ SITEMAP_SITES_FILE = SITEMAP_DIR / "sites.json"
 SITEMAP_DB_FILE = SITEMAP_DIR / "data" / "seen.db"
 
 TRENDS_SEEDS_FILE = TRENDS_DIR / "seeds.txt"
+TRENDS_PROXIES_FILE = TRENDS_DIR / "proxies.txt"
 TRENDS_OUTPUT_DIR = TRENDS_DIR / "output"
 TRENDS_DEBUG_FILE = TRENDS_OUTPUT_DIR / "latest_debug.json"
 TRENDS_CSV_FILE = TRENDS_OUTPUT_DIR / "latest.csv"
@@ -135,6 +136,34 @@ def _count_seeds(path: Path) -> int:
     except OSError:
         return 0
     return len(seen)
+
+
+def _count_proxies_info(path: Path) -> tuple[int, int]:
+    """Return `(total_entries, subscription_count)` from `proxies.txt`."""
+    if not path.exists():
+        return (0, 0)
+    seen: set[str] = set()
+    subs = 0
+    try:
+        for line in path.read_text(encoding="utf-8").splitlines():
+            s = line.split("#", 1)[0].strip()
+            if not s or s in seen:
+                continue
+            seen.add(s)
+            low = s.lower()
+            if low.startswith("sub:"):
+                subs += 1
+            elif low.startswith("http://") or low.startswith("https://"):
+                parsed = urllib.parse.urlsplit(s)
+                if (parsed.path and parsed.path != "/") or bool(parsed.query):
+                    subs += 1
+    except OSError:
+        return (0, 0)
+    return (len(seen), subs)
+
+
+def _count_proxies(path: Path) -> int:
+    return _count_proxies_info(path)[0]
 
 
 def _load_sites_config() -> list[dict[str, Any]]:
@@ -565,6 +594,8 @@ def load_trends_data(selected_date: str = "") -> dict[str, Any]:
     new_count = sum(1 for w in winners if w["status_kind"] == "new")
     rising_count = sum(1 for w in winners if w["status_kind"] == "rising")
 
+    proxies_total, proxies_subs = _count_proxies_info(TRENDS_PROXIES_FILE)
+
     return {
         "exists": TRENDS_DIR.exists(),
         "selected_date": active_date,
@@ -579,6 +610,8 @@ def load_trends_data(selected_date: str = "") -> dict[str, Any]:
         "can_resume": TRENDS_STATE_FILE.exists() and state_incomplete,
         "state_progress": state_progress,
         "seeds_count": _count_seeds(TRENDS_SEEDS_FILE),
+        "proxies_count": proxies_total,
+        "proxies_sub_count": proxies_subs,
         "history_count": len(history_data) if isinstance(history_data, dict) else 0,
         "winners_count": len(winners),
         "new_count": new_count,
@@ -743,6 +776,8 @@ class _TrendsProgressParser:
         self.draw_idx = 1
         self.groups_total = 1
         self.group_idx = 0
+        self.group_done = 0
+        self.batch_done = 0
         self.p4_total = 0
         self.p4_done = 0
         self.state: dict[str, Any] = {
@@ -756,6 +791,24 @@ class _TrendsProgressParser:
 
     def feed(self, line: str) -> None:
         st = self.state
+
+        if "正在拉取订阅" in line:
+            st["phase_label"] = "拉取订阅"
+            st["detail"] = "正在下载节点列表"
+            return
+
+        m = re.search(r"已解析\s*(\d+)\s*个节点，正在并发测速\s*(\d+)\s*个", line)
+        if m:
+            st["phase_label"] = "测速节点"
+            st["detail"] = f"{m.group(1)} 节点 · 测速 {m.group(2)}"
+            return
+
+        m = re.search(r"测速可用\s*(\d+)\s*个节点，已分配\s*(\d+)\s*路并发", line)
+        if m:
+            st["phase_label"] = "节点就绪"
+            st["detail"] = f"{m.group(2)} 路并发（可用 {m.group(1)}）"
+            st["percent"] = max(st["percent"], 2)
+            return
 
         m = re.search(r"已加载断点状态：已完成词根\s*(\d+)/(\d+)", line)
         if m:
@@ -788,6 +841,7 @@ class _TrendsProgressParser:
             self.draws_total = max(int(m.group(2)), 1)
             self.groups_total = max(int(m.group(4)), 1)
             self.group_idx = 0
+            self.group_done = 0
             st["phase"] = 1
             st["detail"] = f"第 {self.draw_idx}/{self.draws_total} 轮 · {self.groups_total} 组"
             return
@@ -795,19 +849,22 @@ class _TrendsProgressParser:
         m = re.search(r"\[第(\d+)抽\s*·\s*组\s*(\d+)/(\d+)\]\s*(.+)", line)
         if m:
             self.draw_idx = int(m.group(1))
-            self.group_idx = int(m.group(2))
+            self.group_idx = max(self.group_idx, int(m.group(2)))
             self.groups_total = max(int(m.group(3)), 1)
             terms = m.group(4).strip()
-            frac = ((self.draw_idx - 1) + (self.group_idx - 0.5) / self.groups_total) / max(self.draws_total, 1)
+            done_ref = max(self.group_done, self.group_idx - 0.5)
+            frac = ((self.draw_idx - 1) + min(done_ref, self.groups_total) / self.groups_total) / max(self.draws_total, 1)
             st["phase"] = 1
             st["phase_label"] = "抽样词根"
             st["percent"] = max(st["percent"], min(44, int(3 + frac * 42)))
-            st["detail"] = f"{self.draw_idx}/{self.draws_total}轮 · {self.group_idx}/{self.groups_total}组 · {terms[:52]}"
+            st["detail"] = f"{self.draw_idx}/{self.draws_total}轮 · {self.group_done}/{self.groups_total}组 · {terms[:48]}"
             return
 
-        if st["phase"] == 1 and "↳ " in line and self.group_idx > 0:
-            frac = ((self.draw_idx - 1) + self.group_idx / self.groups_total) / max(self.draws_total, 1)
+        if st["phase"] == 1 and "↳ " in line:
+            self.group_done = min(self.groups_total, self.group_done + 1)
+            frac = ((self.draw_idx - 1) + self.group_done / max(self.groups_total, 1)) / max(self.draws_total, 1)
             st["percent"] = max(st["percent"], min(45, int(3 + frac * 42)))
+            st["detail"] = f"{self.draw_idx}/{self.draws_total}轮 · {self.group_done}/{self.groups_total}组"
             st["warning"] = ""
             return
 
@@ -822,6 +879,7 @@ class _TrendsProgressParser:
 
         m = re.search(r"=== 阶段 2/4：.*得\s*(\d+)\s*个候选词（待比\s*(\d+)\s*个）", line)
         if m:
+            self.batch_done = 0
             st["phase"] = 2
             st["phase_label"] = "原词对比"
             st["percent"] = max(st["percent"], 46)
@@ -830,6 +888,7 @@ class _TrendsProgressParser:
             return
 
         if "=== 阶段 3/4" in line:
+            self.batch_done = 0
             st["phase"] = 3
             st["warning"] = ""
             if "无需去词根" in line:
@@ -849,12 +908,14 @@ class _TrendsProgressParser:
             b_idx, b_tot = int(m.group(2)), max(int(m.group(3)), 1)
             terms = m.group(4).strip()
             if not sub_kind:
+                self.batch_done = min(b_tot, self.batch_done + 1)
                 if st["phase"] == 2:
-                    st["percent"] = max(st["percent"], min(71, int(46 + (b_idx / b_tot) * 25)))
+                    st["percent"] = max(st["percent"], min(71, int(46 + (self.batch_done / b_tot) * 25)))
                 else:
-                    st["percent"] = max(st["percent"], min(87, int(72 + (b_idx / b_tot) * 15)))
+                    st["percent"] = max(st["percent"], min(87, int(72 + (self.batch_done / b_tot) * 15)))
             prefix = f"{sub_kind} " if sub_kind else ""
-            st["detail"] = f"{prefix}{b_idx}/{b_tot}批 · {terms[:52]}"
+            shown_idx = self.batch_done if not sub_kind else b_idx
+            st["detail"] = f"{prefix}{shown_idx}/{b_tot}批 · {terms[:48]}"
             st["warning"] = ""
             return
 
@@ -1221,6 +1282,17 @@ class DashboardHandler(BaseHTTPRequestHandler):
             )
             return
 
+        if path == "/api/config/proxies":
+            text = TRENDS_PROXIES_FILE.read_text(encoding="utf-8") if TRENDS_PROXIES_FILE.exists() else ""
+            self._send_json(
+                {
+                    "text": text,
+                    "count": _count_proxies(TRENDS_PROXIES_FILE),
+                    "path": str(TRENDS_PROXIES_FILE),
+                }
+            )
+            return
+
         self._send_json({"error": "Not found"}, HTTPStatus.NOT_FOUND)
 
     def do_PUT(self) -> None:  # noqa: N802
@@ -1252,6 +1324,19 @@ class DashboardHandler(BaseHTTPRequestHandler):
             try:
                 _atomic_write_text(TRENDS_SEEDS_FILE, normalized)
                 self._send_json({"ok": True, "count": _count_seeds(TRENDS_SEEDS_FILE)})
+            except OSError as exc:
+                self._send_json({"error": f"写入失败：{exc}"}, HTTPStatus.INTERNAL_SERVER_ERROR)
+            return
+
+        if path == "/api/config/proxies":
+            text = body.get("text")
+            if not isinstance(text, str):
+                self._send_json({"error": "text 必须是字符串"}, HTTPStatus.BAD_REQUEST)
+                return
+            normalized = "\n".join(line.rstrip() for line in text.replace("\r\n", "\n").splitlines()).rstrip("\n") + "\n"
+            try:
+                _atomic_write_text(TRENDS_PROXIES_FILE, normalized)
+                self._send_json({"ok": True, "count": _count_proxies(TRENDS_PROXIES_FILE)})
             except OSError as exc:
                 self._send_json({"error": f"写入失败：{exc}"}, HTTPStatus.INTERNAL_SERVER_ERROR)
             return

@@ -657,6 +657,10 @@
             <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="9" cy="6" r="2" fill="var(--surface)"/><circle cx="15" cy="12" r="2" fill="var(--surface)"/><circle cx="10" cy="18" r="2" fill="var(--surface)"/></svg>
             词根
           </button>
+          <button type="button" id="cfgProxiesBtn">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span id="cfgProxiesLabel">代理</span>
+          </button>
           <button type="button" class="btn-warn" id="resumeTrendsBtn" style="display:none;">
             <svg class="ico ico-sm" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
             续跑
@@ -867,6 +871,23 @@
     <div class="modal-foot">
       <button type="button" class="btn-ghost" data-close="seedsModal">取消</button>
       <button type="button" class="btn-primary" id="saveSeedsBtn">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- Proxies Config Modal -->
+<div class="modal-backdrop" id="proxiesModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="proxiesModalTitle">
+    <div class="modal-head">
+      <h2 id="proxiesModalTitle">proxies.txt</h2>
+      <span class="badge" id="proxiesLiveCount">0</span>
+    </div>
+    <div class="modal-body">
+      <textarea class="seeds-area" id="proxiesTextarea" spellcheck="false" placeholder="直接贴一行机场 / Clash 订阅链接即可自动多节点并发&#10;https://你的机场订阅链接...&#10;&#10;或手填代理（一行一个）：&#10;http://127.0.0.1:7891&#10;http://user:pass@1.2.3.4:8080"></textarea>
+    </div>
+    <div class="modal-foot">
+      <button type="button" class="btn-ghost" data-close="proxiesModal">取消</button>
+      <button type="button" class="btn-primary" id="saveProxiesBtn">保存</button>
     </div>
   </div>
 </div>
@@ -1229,6 +1250,9 @@
       runBtn.textContent = '扫描';
       resBtn.style.display = trends.can_resume ? '' : 'none';
     }
+    const pCnt = trends.proxies_count || 0;
+    const pSub = trends.proxies_sub_count || 0;
+    $('cfgProxiesLabel').textContent = pSub > 0 ? '代理 (订阅)' : (pCnt > 0 ? `代理 (${pCnt})` : '代理');
 
     renderTrendsProgress();
 
@@ -1464,6 +1488,7 @@
     if (!isStaticMode) return;
     $('runTrendsBtn').style.display = 'none';
     $('resumeTrendsBtn').style.display = 'none';
+    $('cfgProxiesBtn').style.display = 'none';
     $('runSitemapBtn').style.display = 'none';
     $('refreshBtn').style.display = 'none';
   }
@@ -1687,6 +1712,45 @@
     }
   }
 
+  function countProxiesText(text) {
+    const set = new Set();
+    text.split(/\r?\n/).forEach(line => {
+      const s = line.split('#', 1)[0].trim();
+      if (s) set.add(s);
+    });
+    return set.size;
+  }
+
+  async function openProxiesModal() {
+    try {
+      const data = await api('/api/config/proxies');
+      $('proxiesTextarea').value = data.text || '';
+      $('proxiesLiveCount').textContent = countProxiesText(data.text || '');
+      $('proxiesModal').classList.add('open');
+      $('proxiesTextarea').focus();
+    } catch (err) {
+      toast(err.message, true);
+    }
+  }
+
+  async function saveProxies() {
+    const btn = $('saveProxiesBtn');
+    btn.disabled = true;
+    try {
+      const res = await api('/api/config/proxies', {
+        method: 'PUT',
+        body: JSON.stringify({ text: $('proxiesTextarea').value }),
+      });
+      $('proxiesModal').classList.remove('open');
+      toast(res.count > 0 ? `已保存 (${res.count} 代理)` : '已保存（系统代理）');
+      await fetchState();
+    } catch (err) {
+      toast(err.message, true);
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
   function domainFromUrl(url) {
     try {
       const h = new URL(url).hostname.toLowerCase();
@@ -1819,8 +1883,10 @@
   $('nextDateBtn').onclick = () => stepDate(-1);
 
   $('cfgSeedsBtn').onclick = openSeedsModal;
+  $('cfgProxiesBtn').onclick = openProxiesModal;
   $('cfgSitesBtn').onclick = openSitesModal;
   $('saveSeedsBtn').onclick = saveSeeds;
+  $('saveProxiesBtn').onclick = saveProxies;
   $('saveSitesBtn').onclick = saveSites;
   $('addSiteBtn').onclick = addSiteRow;
   $('newSiteUrl').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); addSiteRow(); } });
@@ -1831,6 +1897,9 @@
 
   $('seedsTextarea').addEventListener('input', e => {
     $('seedsLiveCount').textContent = countSeedsText(e.target.value);
+  });
+  $('proxiesTextarea').addEventListener('input', e => {
+    $('proxiesLiveCount').textContent = countProxiesText(e.target.value);
   });
 
   $('sitesList').addEventListener('click', e => {
