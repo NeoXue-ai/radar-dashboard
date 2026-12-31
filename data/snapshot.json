@@ -1,28 +1,28 @@
 {
   "mode": "static",
-  "exported_at": "2026-12-31 18:22",
+  "exported_at": "2026-12-31 18:46",
   "trends": {
     "latest_date": "2026-12-31",
     "dates": [
       {
         "date": "2026-12-31",
-        "updated_at": "2026-12-31 18:17",
-        "count": 34,
-        "runs_count": 2,
+        "updated_at": "2026-12-31 18:37",
+        "count": 30,
+        "runs_count": 1,
         "is_latest": true
       },
       {
         "date": "2026-12-28",
         "updated_at": "2026-12-28 02:40",
         "count": 61,
-        "runs_count": 2,
+        "runs_count": 1,
         "is_latest": false
       },
       {
         "date": "2026-12-27",
         "updated_at": "2026-12-27 22:37",
         "count": 65,
-        "runs_count": 3,
+        "runs_count": 1,
         "is_latest": false
       },
       {
@@ -37,10 +37,10 @@
     "timeframe": "now 7-d",
     "benchmark": "gpts",
     "seeds_count": 50,
-    "history_count": 148,
+    "history_count": 154,
     "by_date": {
       "2026-12-31": {
-        "generated_at": "2026-12-31 18:17",
+        "generated_at": "2026-12-31 18:37",
         "benchmark": "gpts",
         "winners": [
           {
@@ -51,89 +51,20 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 3.34,
+            "baseline_lift": 3.23,
             "match_stage": "base_term",
             "origin_query": "sarkari monitor",
             "seed": "monitor",
-            "ratio_recent": 130.67,
-            "ratio_avg": 101.43,
+            "ratio_recent": 111.83,
+            "ratio_avg": 81.71,
             "retention": 1.0,
             "score_label": "+700%",
-            "samples_hit": 3,
-            "samples_total": 3,
+            "samples_hit": 2,
+            "samples_total": 2,
             "benchmark": "gpts",
             "trends_url": "https://trends.google.com/explore?date=now%207-d&q=sarkari%2Cgpts",
             "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=sarkari",
             "google_url": "https://www.google.com/search?q=sarkari"
-          },
-          {
-            "term": "blox fruits",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 2.76,
-            "match_stage": "direct",
-            "origin_query": "blox fruits",
-            "seed": "notifier",
-            "ratio_recent": 107.33,
-            "ratio_avg": 123.95,
-            "retention": 0.668,
-            "score_label": "+150%",
-            "samples_hit": 1,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=blox%20fruits%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=blox%20fruits",
-            "google_url": "https://www.google.com/search?q=blox%20fruits"
-          },
-          {
-            "term": "karmic tail",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 60.11,
-            "match_stage": "direct",
-            "origin_query": "karmic tail",
-            "seed": "calculator",
-            "ratio_recent": 18.76,
-            "ratio_avg": 14.36,
-            "retention": 0.741,
-            "score_label": "+3,550%",
-            "samples_hit": 1,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=karmic%20tail%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=karmic%20tail",
-            "google_url": "https://www.google.com/search?q=karmic%20tail"
-          },
-          {
-            "term": "instagram video danword",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 3.39,
-            "match_stage": "direct",
-            "origin_query": "instagram video danword",
-            "seed": "viewer",
-            "ratio_recent": 15.0,
-            "ratio_avg": 17.64,
-            "retention": 0.805,
-            "score_label": "+30%",
-            "samples_hit": 2,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=instagram%20video%20danword%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=instagram%20video%20danword",
-            "google_url": "https://www.google.com/search?q=instagram%20video%20danword"
           },
           {
             "term": "erudite",
@@ -143,14 +74,14 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 5.04,
+            "baseline_lift": 5.01,
             "match_stage": "direct",
             "origin_query": "erudite",
             "seed": "maker",
-            "ratio_recent": 13.32,
-            "ratio_avg": 3.21,
-            "retention": 1.0,
-            "score_label": "Breakout",
+            "ratio_recent": 12.82,
+            "ratio_avg": 3.67,
+            "retention": 0.764,
+            "score_label": "+4,000%",
             "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
@@ -159,98 +90,27 @@
             "google_url": "https://www.google.com/search?q=erudite"
           },
           {
-            "term": "astra 6.3 game builder",
+            "term": "celebration 2027",
             "aliases": [],
             "discovery_status": "🆕 今日新发现",
             "status_kind": "new",
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 51.0,
+            "baseline_lift": 6.83,
             "match_stage": "direct",
-            "origin_query": "astra 6.3 game builder",
-            "seed": "builder",
-            "ratio_recent": 11.11,
-            "ratio_avg": 11.31,
-            "retention": 0.994,
-            "score_label": "+4,100%",
+            "origin_query": "celebration 2027",
+            "seed": "verifier",
+            "ratio_recent": 10.35,
+            "ratio_avg": 7.34,
+            "retention": 1.0,
+            "score_label": "+300%",
             "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=astra%206.3%20game%20builder%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=astra%206.3%20game%20builder",
-            "google_url": "https://www.google.com/search?q=astra%206.3%20game%20builder"
-          },
-          {
-            "term": "comparator oferte energie electrica",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 33.33,
-            "match_stage": "direct",
-            "origin_query": "comparator oferte energie electrica",
-            "seed": "comparator",
-            "ratio_recent": 11.11,
-            "ratio_avg": 11.31,
-            "retention": 0.994,
-            "score_label": "飙升",
-            "samples_hit": 1,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=comparator%20oferte%20energie%20electrica%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=comparator%20oferte%20energie%20electrica",
-            "google_url": "https://www.google.com/search?q=comparator%20oferte%20energie%20electrica"
-          },
-          {
-            "term": "grate meaning",
-            "aliases": [],
-            "discovery_status": "🔥 第2天在榜·仍在涨",
-            "status_kind": "rising",
-            "first_seen": "2026-12-28",
-            "seen_days_count": 2,
-            "hotspot_type": "new",
-            "baseline_lift": 7.86,
-            "match_stage": "direct",
-            "origin_query": "grate meaning",
-            "seed": "sample",
-            "ratio_recent": 11.11,
-            "ratio_avg": 11.31,
-            "retention": 0.994,
-            "score_label": "+4,950%",
-            "samples_hit": 3,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=grate%20meaning%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=grate%20meaning",
-            "google_url": "https://www.google.com/search?q=grate%20meaning"
-          },
-          {
-            "term": "eyebrow saloon simulator",
-            "aliases": [
-              "saloon simulator eyebrow"
-            ],
-            "discovery_status": "🔥 第2天在榜·仍在涨",
-            "status_kind": "rising",
-            "first_seen": "2026-12-28",
-            "seen_days_count": 2,
-            "hotspot_type": "new",
-            "baseline_lift": 75.0,
-            "match_stage": "direct",
-            "origin_query": "eyebrow saloon simulator",
-            "seed": "simulator",
-            "ratio_recent": 7.12,
-            "ratio_avg": 3.81,
-            "retention": 0.734,
-            "score_label": "飙升",
-            "samples_hit": 2,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=eyebrow%20saloon%20simulator%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=eyebrow%20saloon%20simulator",
-            "google_url": "https://www.google.com/search?q=eyebrow%20saloon%20simulator"
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=celebration%202027%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=celebration%202027",
+            "google_url": "https://www.google.com/search?q=celebration%202027"
           },
           {
             "term": "karmic tail calculator",
@@ -260,20 +120,66 @@
             "first_seen": "2026-12-28",
             "seen_days_count": 2,
             "hotspot_type": "new",
-            "baseline_lift": 85.33,
+            "baseline_lift": 86.33,
             "match_stage": "direct",
             "origin_query": "karmic tail calculator",
             "seed": "calculator",
-            "ratio_recent": 6.81,
-            "ratio_avg": 4.74,
-            "retention": 0.787,
-            "score_label": "+3700%",
-            "samples_hit": 3,
+            "ratio_recent": 8.71,
+            "ratio_avg": 5.37,
+            "retention": 0.951,
+            "score_label": "+3,450%",
+            "samples_hit": 2,
             "samples_total": 3,
             "benchmark": "gpts",
             "trends_url": "https://trends.google.com/explore?date=now%207-d&q=karmic%20tail%20calculator%2Cgpts",
             "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=karmic%20tail%20calculator",
             "google_url": "https://www.google.com/search?q=karmic%20tail%20calculator"
+          },
+          {
+            "term": "eyebrow saloon simulator",
+            "aliases": [],
+            "discovery_status": "🔥 第2天在榜·仍在涨",
+            "status_kind": "rising",
+            "first_seen": "2026-12-28",
+            "seen_days_count": 2,
+            "hotspot_type": "new",
+            "baseline_lift": 75.67,
+            "match_stage": "direct",
+            "origin_query": "eyebrow saloon simulator",
+            "seed": "simulator",
+            "ratio_recent": 7.28,
+            "ratio_avg": 3.95,
+            "retention": 0.754,
+            "score_label": "Breakout",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=eyebrow%20saloon%20simulator%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=eyebrow%20saloon%20simulator",
+            "google_url": "https://www.google.com/search?q=eyebrow%20saloon%20simulator"
+          },
+          {
+            "term": "lopez voice assistant",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 1,
+            "hotspot_type": "new",
+            "baseline_lift": 41.0,
+            "match_stage": "direct",
+            "origin_query": "lopez voice assistant",
+            "seed": "assistant",
+            "ratio_recent": 6.65,
+            "ratio_avg": 0.96,
+            "retention": 1.0,
+            "score_label": "Breakout",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=lopez%20voice%20assistant%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=lopez%20voice%20assistant",
+            "google_url": "https://www.google.com/search?q=lopez%20voice%20assistant"
           },
           {
             "term": "pjl simulator",
@@ -283,14 +189,14 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 87.67,
+            "baseline_lift": 88.33,
             "match_stage": "direct",
             "origin_query": "pjl simulator",
             "seed": "simulator",
-            "ratio_recent": 5.1,
-            "ratio_avg": 2.11,
-            "retention": 1.0,
-            "score_label": "飙升",
+            "ratio_recent": 4.68,
+            "ratio_avg": 2.48,
+            "retention": 0.806,
+            "score_label": "Breakout",
             "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
@@ -306,15 +212,15 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 2.34,
+            "baseline_lift": 2.3,
             "match_stage": "direct",
             "origin_query": "margaritaville cruise",
             "seed": "responder",
-            "ratio_recent": 4.38,
-            "ratio_avg": 2.9,
+            "ratio_recent": 4.44,
+            "ratio_avg": 2.89,
             "retention": 1.0,
-            "score_label": "+450%",
-            "samples_hit": 1,
+            "score_label": "+750%",
+            "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
             "trends_url": "https://trends.google.com/explore?date=now%207-d&q=margaritaville%20cruise%2Cgpts",
@@ -329,15 +235,15 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 71.67,
+            "baseline_lift": 72.33,
             "match_stage": "base_term",
             "origin_query": "2027 bingo card template",
             "seed": "template",
-            "ratio_recent": 4.3,
-            "ratio_avg": 1.95,
+            "ratio_recent": 4.38,
+            "ratio_avg": 1.96,
             "retention": 1.0,
             "score_label": "+450%",
-            "samples_hit": 3,
+            "samples_hit": 2,
             "samples_total": 3,
             "benchmark": "gpts",
             "trends_url": "https://trends.google.com/explore?date=now%207-d&q=2027%20bingo%20card%2Cgpts",
@@ -345,29 +251,50 @@
             "google_url": "https://www.google.com/search?q=2027%20bingo%20card"
           },
           {
-            "term": "based on everything you know about me, create an abstract colour pattern that represents my personality. no characters, no text, just colours and patterns",
-            "aliases": [
-              "based on everything you know about me, create an abstract colour pattern that represents my personality. no characters, no text, just colours and patterns."
-            ],
+            "term": "habit tracker",
+            "aliases": [],
             "discovery_status": "🆕 今日新发现",
             "status_kind": "new",
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 11.0,
+            "baseline_lift": 2.67,
             "match_stage": "direct",
-            "origin_query": "based on everything you know about me, create an abstract colour pattern that represents my personality. no characters, no text, just colours and patterns",
-            "seed": "pattern",
-            "ratio_recent": 3.86,
-            "ratio_avg": 1.16,
-            "retention": 0.988,
-            "score_label": "+2800%",
+            "origin_query": "habit tracker",
+            "seed": "scheduler",
+            "ratio_recent": 3.9,
+            "ratio_avg": 3.05,
+            "retention": 1.0,
+            "score_label": "Breakout",
             "samples_hit": 1,
             "samples_total": 3,
             "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=based%20on%20everything%20you%20know%20about%20me%2C%20create%20an%20abstract%20colour%20pattern%20that%20represents%20my%20personality.%20no%20characters%2C%20no%20text%2C%20just%20colours%20and%20patterns%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=based%20on%20everything%20you%20know%20about%20me%2C%20create%20an%20abstract%20colour%20pattern%20that%20represents%20my%20personality.%20no%20characters%2C%20no%20text%2C%20just%20colours%20and%20patterns",
-            "google_url": "https://www.google.com/search?q=based%20on%20everything%20you%20know%20about%20me%2C%20create%20an%20abstract%20colour%20pattern%20that%20represents%20my%20personality.%20no%20characters%2C%20no%20text%2C%20just%20colours%20and%20patterns"
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=habit%20tracker%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=habit%20tracker",
+            "google_url": "https://www.google.com/search?q=habit%20tracker"
+          },
+          {
+            "term": "lopez voice assistant settlement",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 1,
+            "hotspot_type": "new",
+            "baseline_lift": 48.0,
+            "match_stage": "direct",
+            "origin_query": "lopez voice assistant settlement",
+            "seed": "assistant",
+            "ratio_recent": 3.87,
+            "ratio_avg": 0.54,
+            "retention": 1.0,
+            "score_label": "+3,350%",
+            "samples_hit": 1,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=lopez%20voice%20assistant%20settlement%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=lopez%20voice%20assistant%20settlement",
+            "google_url": "https://www.google.com/search?q=lopez%20voice%20assistant%20settlement"
           },
           {
             "term": "haaland new mexico",
@@ -377,14 +304,14 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 13.37,
+            "baseline_lift": 13.19,
             "match_stage": "direct",
             "origin_query": "haaland new mexico",
             "seed": "maker",
-            "ratio_recent": 3.64,
-            "ratio_avg": 0.61,
-            "retention": 1.0,
-            "score_label": "+2200%",
+            "ratio_recent": 3.84,
+            "ratio_avg": 0.75,
+            "retention": 0.811,
+            "score_label": "+2,450%",
             "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
@@ -400,13 +327,13 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 50.33,
+            "baseline_lift": 50.0,
             "match_stage": "direct",
             "origin_query": "high end italian shoe maker",
             "seed": "maker",
-            "ratio_recent": 3.41,
-            "ratio_avg": 0.56,
-            "retention": 1.0,
+            "ratio_recent": 3.67,
+            "ratio_avg": 0.7,
+            "retention": 0.827,
             "score_label": "Breakout",
             "samples_hit": 3,
             "samples_total": 3,
@@ -416,190 +343,6 @@
             "google_url": "https://www.google.com/search?q=high%20end%20italian%20shoe%20maker"
           },
           {
-            "term": "hello in portuguese",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 5.17,
-            "match_stage": "direct",
-            "origin_query": "hello in portuguese",
-            "seed": "maker",
-            "ratio_recent": 3.06,
-            "ratio_avg": 0.84,
-            "retention": 1.0,
-            "score_label": "+1750%",
-            "samples_hit": 2,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=hello%20in%20portuguese%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=hello%20in%20portuguese",
-            "google_url": "https://www.google.com/search?q=hello%20in%20portuguese"
-          },
-          {
-            "term": "morrisons deposit return scheme 2027",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 38.33,
-            "match_stage": "direct",
-            "origin_query": "morrisons deposit return scheme 2027",
-            "seed": "scheme",
-            "ratio_recent": 2.79,
-            "ratio_avg": 0.44,
-            "retention": 1.0,
-            "score_label": "Breakout",
-            "samples_hit": 3,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=morrisons%20deposit%20return%20scheme%202027%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=morrisons%20deposit%20return%20scheme%202027",
-            "google_url": "https://www.google.com/search?q=morrisons%20deposit%20return%20scheme%202027"
-          },
-          {
-            "term": "pjl slop simulator",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 92.67,
-            "match_stage": "direct",
-            "origin_query": "pjl slop simulator",
-            "seed": "simulator",
-            "ratio_recent": 2.72,
-            "ratio_avg": 1.41,
-            "retention": 0.798,
-            "score_label": "飙升",
-            "samples_hit": 3,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=pjl%20slop%20simulator%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=pjl%20slop%20simulator",
-            "google_url": "https://www.google.com/search?q=pjl%20slop%20simulator"
-          },
-          {
-            "term": "park hanhoo's manager",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 75.0,
-            "match_stage": "direct",
-            "origin_query": "park hanhoo's manager",
-            "seed": "manager",
-            "ratio_recent": 2.51,
-            "ratio_avg": 0.7,
-            "retention": 0.886,
-            "score_label": "+750%",
-            "samples_hit": 3,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=park%20hanhoo%27s%20manager%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=park%20hanhoo%27s%20manager",
-            "google_url": "https://www.google.com/search?q=park%20hanhoo%27s%20manager"
-          },
-          {
-            "term": "instagram video download viewer",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 4.23,
-            "match_stage": "direct",
-            "origin_query": "instagram video download viewer",
-            "seed": "viewer",
-            "ratio_recent": 1.92,
-            "ratio_avg": 1.65,
-            "retention": 1.0,
-            "score_label": "+50%",
-            "samples_hit": 3,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=instagram%20video%20download%20viewer%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=instagram%20video%20download%20viewer",
-            "google_url": "https://www.google.com/search?q=instagram%20video%20download%20viewer"
-          },
-          {
-            "term": "trespass movie",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 68.0,
-            "match_stage": "direct",
-            "origin_query": "trespass movie",
-            "seed": "interpreter",
-            "ratio_recent": 1.67,
-            "ratio_avg": 1.19,
-            "retention": 0.99,
-            "score_label": "Breakout",
-            "samples_hit": 3,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=trespass%20movie%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=trespass%20movie",
-            "google_url": "https://www.google.com/search?q=trespass%20movie"
-          },
-          {
-            "term": "y2mate video downloader application",
-            "aliases": [],
-            "discovery_status": "🔁 第2天在榜",
-            "status_kind": "returning",
-            "first_seen": "2026-12-28",
-            "seen_days_count": 2,
-            "hotspot_type": "new",
-            "baseline_lift": 11.55,
-            "match_stage": "direct",
-            "origin_query": "y2mate video downloader application",
-            "seed": "downloader",
-            "ratio_recent": 1.47,
-            "ratio_avg": 1.46,
-            "retention": 0.925,
-            "score_label": "+80%",
-            "samples_hit": 3,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=y2mate%20video%20downloader%20application%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=y2mate%20video%20downloader%20application",
-            "google_url": "https://www.google.com/search?q=y2mate%20video%20downloader%20application"
-          },
-          {
-            "term": "awake movie",
-            "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
-            "hotspot_type": "new",
-            "baseline_lift": 2.1,
-            "match_stage": "direct",
-            "origin_query": "awake movie",
-            "seed": "interpreter",
-            "ratio_recent": 1.44,
-            "ratio_avg": 1.74,
-            "retention": 0.717,
-            "score_label": "+350%",
-            "samples_hit": 1,
-            "samples_total": 3,
-            "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=awake%20movie%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=awake%20movie",
-            "google_url": "https://www.google.com/search?q=awake%20movie"
-          },
-          {
             "term": "2026 recap template",
             "aliases": [],
             "discovery_status": "🆕 今日新发现",
@@ -607,14 +350,14 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 50.67,
+            "baseline_lift": 50.33,
             "match_stage": "direct",
             "origin_query": "2026 recap template",
             "seed": "template",
-            "ratio_recent": 1.4,
-            "ratio_avg": 0.67,
+            "ratio_recent": 2.89,
+            "ratio_avg": 0.81,
             "retention": 1.0,
-            "score_label": "+350%",
+            "score_label": "+300%",
             "samples_hit": 2,
             "samples_total": 3,
             "benchmark": "gpts",
@@ -630,15 +373,15 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 55.0,
+            "baseline_lift": 55.67,
             "match_stage": "direct",
             "origin_query": "mp bus simulator 2027",
             "seed": "simulator",
-            "ratio_recent": 1.4,
-            "ratio_avg": 0.44,
+            "ratio_recent": 2.8,
+            "ratio_avg": 0.69,
             "retention": 1.0,
-            "score_label": "飙升",
-            "samples_hit": 1,
+            "score_label": "Breakout",
+            "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
             "trends_url": "https://trends.google.com/explore?date=now%207-d&q=mp%20bus%20simulator%202027%2Cgpts",
@@ -646,50 +389,188 @@
             "google_url": "https://www.google.com/search?q=mp%20bus%20simulator%202027"
           },
           {
-            "term": "viral apk",
+            "term": "pjl slop simulator",
             "aliases": [],
             "discovery_status": "🆕 今日新发现",
             "status_kind": "new",
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 2.03,
-            "match_stage": "base_term",
-            "origin_query": "template viral apk",
-            "seed": "template",
-            "ratio_recent": 1.3,
-            "ratio_avg": 1.13,
-            "retention": 0.87,
-            "score_label": "+1,950%",
+            "baseline_lift": 91.33,
+            "match_stage": "direct",
+            "origin_query": "pjl slop simulator",
+            "seed": "simulator",
+            "ratio_recent": 2.56,
+            "ratio_avg": 1.64,
+            "retention": 0.664,
+            "score_label": "Breakout",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=pjl%20slop%20simulator%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=pjl%20slop%20simulator",
+            "google_url": "https://www.google.com/search?q=pjl%20slop%20simulator"
+          },
+          {
+            "term": "instagram video download viewer",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 1,
+            "hotspot_type": "new",
+            "baseline_lift": 4.22,
+            "match_stage": "direct",
+            "origin_query": "instagram video download viewer",
+            "seed": "viewer",
+            "ratio_recent": 2.53,
+            "ratio_avg": 1.8,
+            "retention": 1.0,
+            "score_label": "+50%",
+            "samples_hit": 2,
+            "samples_total": 2,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=instagram%20video%20download%20viewer%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=instagram%20video%20download%20viewer",
+            "google_url": "https://www.google.com/search?q=instagram%20video%20download%20viewer"
+          },
+          {
+            "term": "morrisons deposit return scheme 2027",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 1,
+            "hotspot_type": "new",
+            "baseline_lift": 38.33,
+            "match_stage": "direct",
+            "origin_query": "morrisons deposit return scheme 2027",
+            "seed": "scheme",
+            "ratio_recent": 2.41,
+            "ratio_avg": 0.36,
+            "retention": 1.0,
+            "score_label": "Breakout",
+            "samples_hit": 2,
+            "samples_total": 2,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=morrisons%20deposit%20return%20scheme%202027%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=morrisons%20deposit%20return%20scheme%202027",
+            "google_url": "https://www.google.com/search?q=morrisons%20deposit%20return%20scheme%202027"
+          },
+          {
+            "term": "park hanhoo's manager",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 1,
+            "hotspot_type": "new",
+            "baseline_lift": 74.33,
+            "match_stage": "direct",
+            "origin_query": "park hanhoo's manager",
+            "seed": "manager",
+            "ratio_recent": 2.2,
+            "ratio_avg": 0.77,
+            "retention": 0.674,
+            "score_label": "+750%",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=park%20hanhoo%27s%20manager%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=park%20hanhoo%27s%20manager",
+            "google_url": "https://www.google.com/search?q=park%20hanhoo%27s%20manager"
+          },
+          {
+            "term": "minnesota vikings wide receiver return",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 1,
+            "hotspot_type": "new",
+            "baseline_lift": 33.33,
+            "match_stage": "direct",
+            "origin_query": "minnesota vikings wide receiver return",
+            "seed": "receiver",
+            "ratio_recent": 2.12,
+            "ratio_avg": 0.31,
+            "retention": 1.0,
+            "score_label": "Breakout",
             "samples_hit": 2,
             "samples_total": 3,
             "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=viral%20apk%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=viral%20apk",
-            "google_url": "https://www.google.com/search?q=viral%20apk"
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=minnesota%20vikings%20wide%20receiver%20return%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=minnesota%20vikings%20wide%20receiver%20return",
+            "google_url": "https://www.google.com/search?q=minnesota%20vikings%20wide%20receiver%20return"
           },
           {
-            "term": "fulham manager",
+            "term": "trespass movie",
             "aliases": [],
             "discovery_status": "🆕 今日新发现",
             "status_kind": "new",
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 11.82,
+            "baseline_lift": 70.33,
             "match_stage": "direct",
-            "origin_query": "fulham manager",
-            "seed": "manager",
-            "ratio_recent": 1.28,
-            "ratio_avg": 0.53,
+            "origin_query": "trespass movie",
+            "seed": "interpreter",
+            "ratio_recent": 1.91,
+            "ratio_avg": 1.32,
             "retention": 1.0,
-            "score_label": "+450%",
-            "samples_hit": 1,
+            "score_label": "+4,850%",
+            "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=fulham%20manager%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=fulham%20manager",
-            "google_url": "https://www.google.com/search?q=fulham%20manager"
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=trespass%20movie%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=trespass%20movie",
+            "google_url": "https://www.google.com/search?q=trespass%20movie"
+          },
+          {
+            "term": "veni creator",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 1,
+            "hotspot_type": "new",
+            "baseline_lift": 7.94,
+            "match_stage": "direct",
+            "origin_query": "veni creator",
+            "seed": "creator",
+            "ratio_recent": 1.61,
+            "ratio_avg": 0.39,
+            "retention": 1.0,
+            "score_label": "+160%",
+            "samples_hit": 2,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=veni%20creator%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=veni%20creator",
+            "google_url": "https://www.google.com/search?q=veni%20creator"
+          },
+          {
+            "term": "y2mate video downloader application",
+            "aliases": [],
+            "discovery_status": "🔁 第2天在榜",
+            "status_kind": "returning",
+            "first_seen": "2026-12-28",
+            "seen_days_count": 2,
+            "hotspot_type": "new",
+            "baseline_lift": 11.62,
+            "match_stage": "direct",
+            "origin_query": "y2mate video downloader application",
+            "seed": "downloader",
+            "ratio_recent": 1.58,
+            "ratio_avg": 1.51,
+            "retention": 0.86,
+            "score_label": "+80%",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=y2mate%20video%20downloader%20application%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=y2mate%20video%20downloader%20application",
+            "google_url": "https://www.google.com/search?q=y2mate%20video%20downloader%20application"
           },
           {
             "term": "tiktok video downloader without watermark apk",
@@ -703,10 +584,10 @@
             "match_stage": "direct",
             "origin_query": "tiktok video downloader without watermark apk",
             "seed": "downloader",
-            "ratio_recent": 1.22,
-            "ratio_avg": 1.27,
-            "retention": 0.984,
-            "score_label": "+70%",
+            "ratio_recent": 1.55,
+            "ratio_avg": 1.37,
+            "retention": 1.0,
+            "score_label": "+60%",
             "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
@@ -715,27 +596,50 @@
             "google_url": "https://www.google.com/search?q=tiktok%20video%20downloader%20without%20watermark%20apk"
           },
           {
-            "term": "youtube video downloader application online",
+            "term": "fulham manager",
             "aliases": [],
-            "discovery_status": "🔁 第2天在榜",
-            "status_kind": "returning",
-            "first_seen": "2026-12-28",
-            "seen_days_count": 2,
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 8.09,
+            "baseline_lift": 12.01,
             "match_stage": "direct",
-            "origin_query": "youtube video downloader application online",
-            "seed": "downloader",
-            "ratio_recent": 1.22,
-            "ratio_avg": 1.45,
-            "retention": 0.846,
-            "score_label": "+40%",
-            "samples_hit": 1,
+            "origin_query": "fulham manager",
+            "seed": "manager",
+            "ratio_recent": 1.34,
+            "ratio_avg": 0.54,
+            "retention": 1.0,
+            "score_label": "+450%",
+            "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=youtube%20video%20downloader%20application%20online%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=youtube%20video%20downloader%20application%20online",
-            "google_url": "https://www.google.com/search?q=youtube%20video%20downloader%20application%20online"
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=fulham%20manager%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=fulham%20manager",
+            "google_url": "https://www.google.com/search?q=fulham%20manager"
+          },
+          {
+            "term": "viral apk",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 1,
+            "hotspot_type": "new",
+            "baseline_lift": 2.01,
+            "match_stage": "base_term",
+            "origin_query": "template viral apk",
+            "seed": "template",
+            "ratio_recent": 1.34,
+            "ratio_avg": 1.14,
+            "retention": 0.879,
+            "score_label": "+2,000%",
+            "samples_hit": 2,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=viral%20apk%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=viral%20apk",
+            "google_url": "https://www.google.com/search?q=viral%20apk"
           },
           {
             "term": "uphill simulator naik gunung",
@@ -745,15 +649,15 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 86.33,
+            "baseline_lift": 88.0,
             "match_stage": "direct",
             "origin_query": "uphill simulator naik gunung",
             "seed": "simulator",
-            "ratio_recent": 1.1,
-            "ratio_avg": 0.56,
-            "retention": 0.862,
-            "score_label": "飙升",
-            "samples_hit": 2,
+            "ratio_recent": 1.2,
+            "ratio_avg": 0.65,
+            "retention": 0.85,
+            "score_label": "Breakout",
+            "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
             "trends_url": "https://trends.google.com/explore?date=now%207-d&q=uphill%20simulator%20naik%20gunung%2Cgpts",
@@ -768,13 +672,13 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 2.79,
+            "baseline_lift": 2.78,
             "match_stage": "base_term",
             "origin_query": "penny pincher planner",
             "seed": "planner",
-            "ratio_recent": 1.09,
+            "ratio_recent": 1.13,
             "ratio_avg": 0.98,
-            "retention": 0.75,
+            "retention": 0.773,
             "score_label": "+200%",
             "samples_hit": 3,
             "samples_total": 3,
@@ -784,27 +688,27 @@
             "google_url": "https://www.google.com/search?q=penny%20pincher"
           },
           {
-            "term": "starbucks sticker",
+            "term": "save from video downloader",
             "aliases": [],
-            "discovery_status": "🆕 今日新发现",
-            "status_kind": "new",
-            "first_seen": "2026-12-31",
-            "seen_days_count": 1,
+            "discovery_status": "🔁 第2天在榜",
+            "status_kind": "returning",
+            "first_seen": "2026-12-28",
+            "seen_days_count": 2,
             "hotspot_type": "new",
-            "baseline_lift": 2.45,
-            "match_stage": "base_term",
-            "origin_query": "starbucks sticker checker",
-            "seed": "checker",
-            "ratio_recent": 1.09,
-            "ratio_avg": 1.1,
-            "retention": 0.91,
-            "score_label": "+120%",
-            "samples_hit": 1,
+            "baseline_lift": 2.75,
+            "match_stage": "direct",
+            "origin_query": "save from video downloader",
+            "seed": "downloader",
+            "ratio_recent": 1.06,
+            "ratio_avg": 0.98,
+            "retention": 0.984,
+            "score_label": "+50%",
+            "samples_hit": 3,
             "samples_total": 3,
             "benchmark": "gpts",
-            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=starbucks%20sticker%2Cgpts",
-            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=starbucks%20sticker",
-            "google_url": "https://www.google.com/search?q=starbucks%20sticker"
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=save%20from%20video%20downloader%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=save%20from%20video%20downloader",
+            "google_url": "https://www.google.com/search?q=save%20from%20video%20downloader"
           },
           {
             "term": "harada method",
@@ -814,13 +718,13 @@
             "first_seen": "2026-12-31",
             "seen_days_count": 1,
             "hotspot_type": "new",
-            "baseline_lift": 21.6,
+            "baseline_lift": 21.52,
             "match_stage": "base_term",
             "origin_query": "harada method template",
             "seed": "template",
             "ratio_recent": 1.03,
             "ratio_avg": 0.77,
-            "retention": 0.825,
+            "retention": 0.81,
             "score_label": "+250%",
             "samples_hit": 1,
             "samples_total": 3,
@@ -830,9 +734,9 @@
             "google_url": "https://www.google.com/search?q=harada%20method"
           }
         ],
-        "new_count": 29,
-        "rising_count": 3,
-        "evergreen_filtered": 74
+        "new_count": 26,
+        "rising_count": 2,
+        "evergreen_filtered": 62
       },
       "2026-12-28": {
         "generated_at": "2026-12-28 02:40",
@@ -4050,13 +3954,202 @@
     }
   },
   "sitemap": {
-    "last_run": "2026-12-31 09:04",
+    "last_run": "2026-12-31 18:37",
     "sites_count": 10,
     "sites_total_configured": 10,
     "ok_sites": 10,
     "err_sites": 0,
-    "total_seen": 55987,
+    "total_seen": 56250,
     "rows": [
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/add-text-to-speech-to-screen-recording",
+        "kw": "add text to speech to screen recording",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=add+text+to+speech+to+screen+recording"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/ai-video-editing-workflow-shorts",
+        "kw": "ai video editing workflow shorts",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+video+editing+workflow+shorts"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/ai-video-workflow-product-ads",
+        "kw": "ai video workflow product ads",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+video+workflow+product+ads"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/automate-repetitive-video-editing-chatgpt-skydive",
+        "kw": "automate repetitive video editing chatgpt skydive",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=automate+repetitive+video+editing+chatgpt+skydive"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/best-ai-video-workflow",
+        "kw": "best ai video workflow",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=best+ai+video+workflow"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/chatgpt-skydive-prompts-capcut-video-editing",
+        "kw": "chatgpt skydive prompts capcut video editing",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=chatgpt+skydive+prompts+capcut+video+editing"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/chatgpt-skydive-raw-footage-to-finished-video",
+        "kw": "chatgpt skydive raw footage to finished video",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=chatgpt+skydive+raw+footage+to+finished+video"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/chatgpt-skydive-vs-capcut-plugin",
+        "kw": "chatgpt skydive vs capcut plugin",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=chatgpt+skydive+vs+capcut+plugin"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/coffee-commercial-one-take-cold-brew",
+        "kw": "coffee commercial one take cold brew",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=coffee+commercial+one+take+cold+brew"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/download-ai-videos-for-free-without-a-watermark",
+        "kw": "download ai videos for free without a watermark",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=download+ai+videos+for+free+without+a+watermark"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/edit-videos-using-voice-commands-with-chatgpt-skydive",
+        "kw": "edit videos using voice commands with chatgpt skydive",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=edit+videos+using+voice+commands+with+chatgpt+skydive"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/fit-short-seedance-clip-to-voiceover",
+        "kw": "fit short seedance clip to voiceover",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=fit+short+seedance+clip+to+voiceover"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/free-text-to-speech-for-video-voiceovers",
+        "kw": "free text to speech for video voiceovers",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=free+text+to+speech+for+video+voiceovers"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/generate-captions-export-srt-file-captioned-video",
+        "kw": "generate captions export srt file captioned video",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=generate+captions+export+srt+file+captioned+video"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/how-to-change-a-voice-in-a-video-with-capcut",
+        "kw": "how to change a voice in a video with capcut",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+change+a+voice+in+a+video+with+capcut"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/how-to-edit-videos-with-chatgpt-skydive-in-capcut",
+        "kw": "how to edit videos with chatgpt skydive in capcut",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+edit+videos+with+chatgpt+skydive+in+capcut"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/how-to-upscale-a-screen-recording",
+        "kw": "how to upscale a screen recording",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+upscale+a+screen+recording"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/learn-video-editing-with-chatgpt-skydive",
+        "kw": "learn video editing with chatgpt skydive",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=learn+video+editing+with+chatgpt+skydive"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/make-new-year-countdown-video-with-template",
+        "kw": "make new year countdown video with template",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=make+new+year+countdown+video+with+template"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/motion-template-vs-image-to-video-ai-for-product-ads",
+        "kw": "motion template vs image to video ai for product ads",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=motion+template+vs+image+to+video+ai+for+product+ads"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/real-estate-listing-videos-home-office",
+        "kw": "real estate listing videos home office",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=real+estate+listing+videos+home+office"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/remove-and-replace-video-background-without-green-screen",
+        "kw": "remove and replace video background without green screen",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=remove+and+replace+video+background+without+green+screen"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/remove-background-noise-video-keep-voices-clear",
+        "kw": "remove background noise video keep voices clear",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=remove+background+noise+video+keep+voices+clear"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/talking-head-video-one-camera-four-angles",
+        "kw": "talking head video one camera four angles",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=talking+head+video+one+camera+four+angles"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/travel-vlog-camera-angles-vancouver",
+        "kw": "travel vlog camera angles vancouver",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=travel+vlog+camera+angles+vancouver"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/turn-a-script-and-screen-recording-into-a-product-tutorial",
+        "kw": "turn a script and screen recording into a product tutorial",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=turn+a+script+and+screen+recording+into+a+product+tutorial"
+      },
+      {
+        "site": "capcut.com",
+        "url": "https://www.capcut.com/resource/ugc-video-examples-with-and-without-voiceover",
+        "kw": "ugc video examples with and without voiceover",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ugc+video+examples+with+and+without+voiceover"
+      },
       {
         "site": "domoai.app",
         "url": "https://www.domoai.app/scenarios/ai-transition/warm-transition-child",
@@ -4094,10 +4187,185 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/2027-burning-scroll",
+        "kw": "2027 burning scroll",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=2027+burning+scroll"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-image/aakash-ai-tech-photo-prompts",
         "kw": "aakash ai tech photo prompts",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=aakash+ai+tech+photo+prompts"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-birthday-card-makers-photos-names-greetings",
+        "kw": "ai birthday card makers photos names greetings",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+birthday+card+makers+photos+names+greetings"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-bubble-letter-tools",
+        "kw": "ai bubble letter tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+bubble+letter+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-certificate-design-tools-layouts-batch-verification",
+        "kw": "ai certificate design tools layouts batch verification",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+certificate+design+tools+layouts+batch+verification"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-custom-cake-design-tools",
+        "kw": "ai custom cake design tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+custom+cake+design+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-custom-sneaker-design-tools",
+        "kw": "ai custom sneaker design tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+custom+sneaker+design+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-doodle-art-generators-compared",
+        "kw": "ai doodle art generators compared",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+doodle+art+generators+compared"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-handwritten-signature-generators",
+        "kw": "ai handwritten signature generators",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+handwritten+signature+generators"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-lofi-artwork-tools",
+        "kw": "ai lofi artwork tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+lofi+artwork+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-mech-design-tools-compared",
+        "kw": "ai mech design tools compared",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+mech+design+tools+compared"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-mockup-generators-by-surface",
+        "kw": "ai mockup generators by surface",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+mockup+generators+by+surface"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-pet-portrait-tools-by-style-reference",
+        "kw": "ai pet portrait tools by style reference",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+pet+portrait+tools+by+style+reference"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-photo-to-chibi-character-tools",
+        "kw": "ai photo to chibi character tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+photo+to+chibi+character+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-photos-of-yourself-free-app",
+        "kw": "ai photos of yourself free app",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+photos+of+yourself+free+app"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-postcard-makers-photos-messages-print",
+        "kw": "ai postcard makers photos messages print",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+postcard+makers+photos+messages+print"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-scrapbook-page-generators-compared",
+        "kw": "ai scrapbook page generators compared",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+scrapbook+page+generators+compared"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-tools-custom-jewelry-design-to-casting",
+        "kw": "ai tools custom jewelry design to casting",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+tools+custom+jewelry+design+to+casting"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-tools-design-custom-mug",
+        "kw": "ai tools design custom mug",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+tools+design+custom+mug"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-tools-design-graduation-invitation",
+        "kw": "ai tools design graduation invitation",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+tools+design+graduation+invitation"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-tools-design-sports-jersey",
+        "kw": "ai tools design sports jersey",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+tools+design+sports+jersey"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-tools-photo-to-toy-figure-packaging-3d",
+        "kw": "ai tools photo to toy figure packaging 3d",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+tools+photo+to+toy+figure+packaging+3d"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-tools-to-design-a-bookmark",
+        "kw": "ai tools to design a bookmark",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+tools+to+design+a+bookmark"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-tools-turn-photo-into-magazine-cover",
+        "kw": "ai tools turn photo into magazine cover",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+tools+turn+photo+into+magazine+cover"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-washi-tape-pattern-design-tools",
+        "kw": "ai washi tape pattern design tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+washi+tape+pattern+design+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ai-yearbook-photo-generators-compared",
+        "kw": "ai yearbook photo generators compared",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+yearbook+photo+generators+compared"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4136,6 +4404,13 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/canva-alternatives-photo-relighting",
+        "kw": "canva alternatives photo relighting",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=canva+alternatives+photo+relighting"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-image/christmas-tree-ornament-cutout",
         "kw": "christmas tree ornament cutout",
         "date": "2026-12-31",
@@ -4164,6 +4439,34 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/create-image-variations-for-free",
+        "kw": "create image variations for free",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=create+image+variations+for+free"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/create-realistic-ai-couple-photo",
+        "kw": "create realistic ai couple photo",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=create+realistic+ai+couple+photo"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/custom-newspaper-front-page-tools",
+        "kw": "custom newspaper front page tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=custom+newspaper+front+page+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/disintegration-effect",
+        "kw": "disintegration effect",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=disintegration+effect"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-image/displacement-effect",
         "kw": "displacement effect",
         "date": "2026-12-31",
@@ -4178,10 +4481,52 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/dnd-map-makers-world-town-battle-scales",
+        "kw": "dnd map makers world town battle scales",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=dnd+map+makers+world+town+battle+scales"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-image/dreadlock-filter",
         "kw": "dreadlock filter",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=dreadlock+filter"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/emojora-ai-prompts",
+        "kw": "emojora ai prompts",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=emojora+ai+prompts"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/event-ticket-ai-design-tools-compared",
+        "kw": "event ticket ai design tools compared",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=event+ticket+ai+design+tools+compared"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/flat-illustration-ai-tools-compared",
+        "kw": "flat illustration ai tools compared",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=flat+illustration+ai+tools+compared"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/free-ai-image-generators-besides-chatgpt",
+        "kw": "free ai image generators besides chatgpt",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=free+ai+image+generators+besides+chatgpt"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/free-online-ai-photo-editing",
+        "kw": "free online ai photo editing",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=free+online+ai+photo+editing"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4192,10 +4537,38 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/how-to-create-a-realistic-viking-portrait-using-ai",
+        "kw": "how to create a realistic viking portrait using ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+create+a+realistic+viking+portrait+using+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/how-to-make-dark-fantasy-ai-images",
+        "kw": "how to make dark fantasy ai images",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+dark+fantasy+ai+images"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-image/incursion-upside-down-world-effect",
         "kw": "incursion upside down world effect",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=incursion+upside+down+world+effect"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/keep-a-character-consistent-across-scenes",
+        "kw": "keep a character consistent across scenes",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=keep+a+character+consistent+across+scenes"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/make-wanted-poster-from-photo-ai-tools",
+        "kw": "make wanted poster from photo ai tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=make+wanted+poster+from+photo+ai+tools"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4206,10 +4579,45 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/nail-art-generators-compared",
+        "kw": "nail art generators compared",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=nail+art+generators+compared"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/nr-prompt",
+        "kw": "nr prompt",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=nr+prompt"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/original-mythical-creature-ai-tools",
+        "kw": "original mythical creature ai tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=original+mythical+creature+ai+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/parallax-animation",
+        "kw": "parallax animation",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=parallax+animation"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-image/pg-editor-prompts",
         "kw": "pg editor prompts",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pg+editor+prompts"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/photo-blueprint",
+        "kw": "photo blueprint",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=photo+blueprint"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4220,10 +4628,38 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/photo-to-animal-portrait-tools",
+        "kw": "photo to animal portrait tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=photo+to+animal+portrait+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/photo-to-superhero-ai-tools",
+        "kw": "photo to superhero ai tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=photo+to+superhero+ai+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/pixel-sorting",
+        "kw": "pixel sorting",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pixel+sorting"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-image/pixelcut-ai-photo-editor-alternative",
         "kw": "pixelcut ai photo editor alternative",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pixelcut+ai+photo+editor+alternative"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/product-description-to-lifestyle-photo",
+        "kw": "product description to lifestyle photo",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=product+description+to+lifestyle+photo"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4234,10 +4670,31 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/remove-people-from-travel-photos",
+        "kw": "remove people from travel photos",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=remove+people+from+travel+photos"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/replace-one-object-in-photo",
+        "kw": "replace one object in photo",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=replace+one+object+in+photo"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-image/sad-face-filter",
         "kw": "sad face filter",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sad+face+filter"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/selfie-to-glamour-portrait-tools",
+        "kw": "selfie to glamour portrait tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=selfie+to+glamour+portrait+tools"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4262,6 +4719,27 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/tools-for-changing-clothing-colors-in-photos",
+        "kw": "tools for changing clothing colors in photos",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=tools+for+changing+clothing+colors+in+photos"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/travel-wrapped-2026-prompt",
+        "kw": "travel wrapped 2026 prompt",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=travel+wrapped+2026+prompt"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/turn-photo-into-pop-art",
+        "kw": "turn photo into pop art",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=turn+photo+into+pop+art"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-model/kling-4-0-vs-kling-3-0",
         "kw": "kling 4 0 vs kling 3 0",
         "date": "2026-12-31",
@@ -4283,10 +4761,94 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/2027-is-coming-buddy-trend",
+        "kw": "2027 is coming buddy trend",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=2027+is+coming+buddy+trend"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/ai-comedy-skit-video-tools",
+        "kw": "ai comedy skit video tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+comedy+skit+video+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/ai-dancing-video-apps-from-photo",
+        "kw": "ai dancing video apps from photo",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+dancing+video+apps+from+photo"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/ai-kung-fu-fight-video-generators",
+        "kw": "ai kung fu fight video generators",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+kung+fu+fight+video+generators"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/ai-stock-video-generators-b-roll-scripted-edits",
+        "kw": "ai stock video generators b roll scripted edits",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+stock+video+generators+b+roll+scripted+edits"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/ai-tools-for-analog-horror-videos",
+        "kw": "ai tools for analog horror videos",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+tools+for+analog+horror+videos"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/ai-video-generators-3d-animation-character-motion",
+        "kw": "ai video generators 3d animation character motion",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+video+generators+3d+animation+character+motion"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/ai-video-outro-makers",
+        "kw": "ai video outro makers",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+video+outro+makers"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/ai-video-transition-generators",
+        "kw": "ai video transition generators",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+video+transition+generators"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/animate-a-poster",
+        "kw": "animate a poster",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=animate+a+poster"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/animate-product-photo-ad",
+        "kw": "animate product photo ad",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=animate+product+photo+ad"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-video/anime-asteroid-impact",
         "kw": "anime asteroid impact",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=anime+asteroid+impact"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/best-ai-video-generator-for-2d-animation",
+        "kw": "best ai video generator for 2d animation",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=best+ai+video+generator+for+2d+animation"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4304,6 +4866,34 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/cartoon-animation-doing-homework",
+        "kw": "cartoon animation doing homework",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=cartoon+animation+doing+homework"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/chalk-animation",
+        "kw": "chalk animation",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=chalk+animation"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/cheapest-image-to-video-ai-generator",
+        "kw": "cheapest image to video ai generator",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=cheapest+image+to+video+ai+generator"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/clone-effect",
+        "kw": "clone effect",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=clone+effect"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-video/coat-throw-transition",
         "kw": "coat throw transition",
         "date": "2026-12-31",
@@ -4311,10 +4901,52 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/convert-runway-photos-into-videos",
+        "kw": "convert runway photos into videos",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=convert+runway+photos+into+videos"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/create-ai-avatar-videos-employee-onboarding",
+        "kw": "create ai avatar videos employee onboarding",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=create+ai+avatar+videos+employee+onboarding"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/create-free-ai-youtube-shorts",
+        "kw": "create free ai youtube shorts",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=create+free+ai+youtube+shorts"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/create-magic-videos-using-ai-tools",
+        "kw": "create magic videos using ai tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=create+magic+videos+using+ai+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/create-romantic-animation-free-tools",
+        "kw": "create romantic animation free tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=create+romantic+animation+free+tools"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-video/dig-in-the-light-ai-baby-dance",
         "kw": "dig in the light ai baby dance",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=dig+in+the+light+ai+baby+dance"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/dog-dancing-video-ai-tools",
+        "kw": "dog dancing video ai tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=dog+dancing+video+ai+tools"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4336,6 +4968,104 @@
         "kw": "fashion show front row ai zoom",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=fashion+show+front+row+ai+zoom"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/flipbook-animation",
+        "kw": "flipbook animation",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=flipbook+animation"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/free-ai-video-tools-motion-control-compared",
+        "kw": "free ai video tools motion control compared",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=free+ai+video+tools+motion+control+compared"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-ai-creates-realistic-animal-videos-and-images",
+        "kw": "how ai creates realistic animal videos and images",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+ai+creates+realistic+animal+videos+and+images"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-generate-video-from-multiple-images-ai",
+        "kw": "how to generate video from multiple images ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+generate+video+from+multiple+images+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-make-a-storm-video-with-ai",
+        "kw": "how to make a storm video with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+a+storm+video+with+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-make-ai-steak-food-video",
+        "kw": "how to make ai steak food video",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+ai+steak+food+video"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-make-an-ai-video-with-my-face",
+        "kw": "how to make an ai video with my face",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+an+ai+video+with+my+face"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-make-behind-the-scenes-video-with-ai",
+        "kw": "how to make behind the scenes video with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+behind+the+scenes+video+with+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-make-dark-fantasy-ai-videos",
+        "kw": "how to make dark fantasy ai videos",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+dark+fantasy+ai+videos"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-make-football-videos-with-ai",
+        "kw": "how to make football videos with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+football+videos+with+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-make-liminal-space-videos-with-ai",
+        "kw": "how to make liminal space videos with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+liminal+space+videos+with+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-make-travel-videos-with-ai",
+        "kw": "how to make travel videos with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+travel+videos+with+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/how-to-make-trippy-ai-videos",
+        "kw": "how to make trippy ai videos",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+trippy+ai+videos"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/human-christmas-tree",
+        "kw": "human christmas tree",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=human+christmas+tree"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4374,10 +5104,52 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/liquid-transition",
+        "kw": "liquid transition",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=liquid+transition"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/loop-video-generator-ai",
+        "kw": "loop video generator ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=loop+video+generator+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-video/luxury-outfit-transition",
         "kw": "luxury outfit transition",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=luxury+outfit+transition"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/make-animated-cartoon-video-with-ai",
+        "kw": "make animated cartoon video with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=make+animated+cartoon+video+with+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/make-brainrot-video-with-ai",
+        "kw": "make brainrot video with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=make+brainrot+video+with+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/make-gorilla-video-with-ai",
+        "kw": "make gorilla video with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=make+gorilla+video+with+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/morphing-video",
+        "kw": "morphing video",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=morphing+video"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4388,10 +5160,52 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/new-year-refresh",
+        "kw": "new year refresh",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=new+year+refresh"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/ninja-themed-animation-tools-online",
+        "kw": "ninja themed animation tools online",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ninja+themed+animation+tools+online"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/pet-happy-new-year-pyro-ai",
+        "kw": "pet happy new year pyro ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pet+happy+new+year+pyro+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/puppet-animation",
+        "kw": "puppet animation",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=puppet+animation"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-video/robot-to-bike-transformation",
         "kw": "robot to bike transformation",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=robot+to+bike+transformation"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/sand-animation",
+        "kw": "sand animation",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sand+animation"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/sketch-to-short-video",
+        "kw": "sketch to short video",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sketch+to+short+video"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4402,10 +5216,45 @@
       },
       {
         "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/start-and-end-frame-ai-video-free",
+        "kw": "start and end frame ai video free",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=start+and+end+frame+ai+video+free"
+      },
+      {
+        "site": "dreamina.capcut.com",
         "url": "https://dreamina.capcut.com/ai-video/street-dog-jumps",
         "kw": "street dog jumps",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=street+dog+jumps"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/strobe-effect",
+        "kw": "strobe effect",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=strobe+effect"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/teleportation-videos",
+        "kw": "teleportation videos",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=teleportation+videos"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/two-photo-video-transition",
+        "kw": "two photo video transition",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=two+photo+video+transition"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/vertical-video-from-text",
+        "kw": "vertical video from text",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=vertical+video+from+text"
       },
       {
         "site": "dreamina.capcut.com",
@@ -4469,6 +5318,13 @@
         "kw": "ai kimono filter",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+kimono+filter"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/photo-effects/birth-of-venus-painting",
+        "kw": "birth of venus painting",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=birth+of+venus+painting"
       },
       {
         "site": "goenhance.ai",
@@ -4542,6 +5398,13 @@
       },
       {
         "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/ai-hydraulic-press-video-generator",
+        "kw": "ai hydraulic press video generator",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+hydraulic+press+video+generator"
+      },
+      {
+        "site": "goenhance.ai",
         "url": "https://www.goenhance.ai/video-effects/ai-iron-man",
         "kw": "ai iron man",
         "date": "2026-12-31",
@@ -4556,10 +5419,38 @@
       },
       {
         "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/ai-roast-filter",
+        "kw": "ai roast filter",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+roast+filter"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/ai-steering-wheel-glow-up",
+        "kw": "ai steering wheel glow up",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+steering+wheel+glow+up"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/ai-what-happens-next-filter",
+        "kw": "ai what happens next filter",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+what+happens+next+filter"
+      },
+      {
+        "site": "goenhance.ai",
         "url": "https://www.goenhance.ai/video-effects/baby-doll-dance-ai",
         "kw": "baby doll dance ai",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=baby+doll+dance+ai"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/bee-ai-filter",
+        "kw": "bee ai filter",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=bee+ai+filter"
       },
       {
         "site": "goenhance.ai",
@@ -4626,6 +5517,13 @@
       },
       {
         "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/he-wanna-pay-full-price",
+        "kw": "he wanna pay full price",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=he+wanna+pay+full+price"
+      },
+      {
+        "site": "goenhance.ai",
         "url": "https://www.goenhance.ai/video-effects/hoy-todo-cambio-ai",
         "kw": "hoy todo cambio ai",
         "date": "2026-12-31",
@@ -4654,6 +5552,13 @@
       },
       {
         "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/james-bond-007-reveal",
+        "kw": "james bond 007 reveal",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=james+bond+007+reveal"
+      },
+      {
+        "site": "goenhance.ai",
         "url": "https://www.goenhance.ai/video-effects/k-on-ai",
         "kw": "k on ai",
         "date": "2026-12-31",
@@ -4668,10 +5573,24 @@
       },
       {
         "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/lil-tony-boogers-money-trend",
+        "kw": "lil tony boogers money trend",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=lil+tony+boogers+money+trend"
+      },
+      {
+        "site": "goenhance.ai",
         "url": "https://www.goenhance.ai/video-effects/multiverse-transformation",
         "kw": "multiverse transformation",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=multiverse+transformation"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/nightwing-ai-trend",
+        "kw": "nightwing ai trend",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=nightwing+ai+trend"
       },
       {
         "site": "goenhance.ai",
@@ -4696,10 +5615,24 @@
       },
       {
         "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/running-day-clone-transition",
+        "kw": "running day clone transition",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=running+day+clone+transition"
+      },
+      {
+        "site": "goenhance.ai",
         "url": "https://www.goenhance.ai/video-effects/rush-hour-ai",
         "kw": "rush hour ai",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=rush+hour+ai"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/sky-falling-ai",
+        "kw": "sky falling ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sky+falling+ai"
       },
       {
         "site": "goenhance.ai",
@@ -4836,10 +5769,87 @@
       },
       {
         "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/aifaceswap",
+        "kw": "aifaceswap",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=aifaceswap"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/capcut",
+        "kw": "capcut",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=capcut"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/deepswapper",
+        "kw": "deepswapper",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=deepswapper"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/dreamina",
+        "kw": "dreamina",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=dreamina"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/hailuo",
+        "kw": "hailuo",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=hailuo"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/invideo",
+        "kw": "invideo",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=invideo"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/pica-ai",
+        "kw": "pica ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pica+ai"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/remaker-ai",
+        "kw": "remaker ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=remaker+ai"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/vidnoz",
+        "kw": "vidnoz",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=vidnoz"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/viggle",
+        "kw": "viggle",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=viggle"
+      },
+      {
+        "site": "magichour.ai",
         "url": "https://magichour.ai/templates/product-ads",
         "kw": "product ads",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=product+ads"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/2000s-mirror-selfie",
+        "kw": "2000s mirror selfie",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=2000s+mirror+selfie"
       },
       {
         "site": "magichour.ai",
@@ -4857,10 +5867,24 @@
       },
       {
         "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/ai-handwriting-translator",
+        "kw": "ai handwriting translator",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+handwriting+translator"
+      },
+      {
+        "site": "magichour.ai",
         "url": "https://magichour.ai/tools/ai-poster-generator",
         "kw": "ai poster generator",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+poster+generator"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/brown-hair-color",
+        "kw": "brown hair color",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=brown+hair+color"
       },
       {
         "site": "magichour.ai",
@@ -4871,10 +5895,59 @@
       },
       {
         "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/cook-from-ingredients",
+        "kw": "cook from ingredients",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=cook+from+ingredients"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/create-an-id-photo",
+        "kw": "create an id photo",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=create+an+id+photo"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/cross-section-generator",
+        "kw": "cross section generator",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=cross+section+generator"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/explosive-background",
+        "kw": "explosive background",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=explosive+background"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/hairstyle-crew-cut",
+        "kw": "hairstyle crew cut",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=hairstyle+crew+cut"
+      },
+      {
+        "site": "magichour.ai",
         "url": "https://magichour.ai/tools/merchandise-design",
         "kw": "merchandise design",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=merchandise+design"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/modern-office-background",
+        "kw": "modern office background",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=modern+office+background"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/mountain-sunset-background",
+        "kw": "mountain sunset background",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=mountain+sunset+background"
       },
       {
         "site": "magichour.ai",
@@ -4884,11 +5957,46 @@
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=photo+to+cartoon"
       },
       {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/product-photo-cleanup",
+        "kw": "product photo cleanup",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=product+photo+cleanup"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/remove-color-from-image",
+        "kw": "remove color from image",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=remove+color+from+image"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/remove-emoji-from-photo",
+        "kw": "remove emoji from photo",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=remove+emoji+from+photo"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/whiteboard-marker-art",
+        "kw": "whiteboard marker art",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=whiteboard+marker+art"
+      },
+      {
         "site": "openart.ai",
         "url": "https://openart.ai/ai-model/magi-2-5/",
         "kw": "magi 2 5",
         "date": "2026-12-31",
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=magi+2+5"
+      },
+      {
+        "site": "openart.ai",
+        "url": "https://openart.ai/blog/ai-generated-products-to-sell/",
+        "kw": "ai generated products to sell",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+generated+products+to+sell"
       },
       {
         "site": "openart.ai",
@@ -4975,6 +6083,643 @@
         "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=independence+day"
       },
       {
+        "site": "openart.ai",
+        "url": "https://openart.ai/mcp/grok/",
+        "kw": "grok",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=grok"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/add-subtitles-to-video",
+        "kw": "add subtitles to video",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=add+subtitles+to+video"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/ai-music-generator",
+        "kw": "ai music generator",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+music+generator"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/app/ai-electronics-demo-video-maker",
+        "kw": "ai electronics demo video maker",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+electronics+demo+video+maker"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/app/ai-startup-video-maker",
+        "kw": "ai startup video maker",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+startup+video+maker"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/app/ai-supplement-ads-video-maker",
+        "kw": "ai supplement ads video maker",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+supplement+ads+video+maker"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/app/ai-video-quiz-maker",
+        "kw": "ai video quiz maker",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+video+quiz+maker"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/app/video-mockup-generator",
+        "kw": "video mockup generator",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=video+mockup+generator"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/audio-tools",
+        "kw": "audio tools",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=audio+tools"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/crop-video",
+        "kw": "crop video",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=crop+video"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/discord-video-compressor",
+        "kw": "discord video compressor",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=discord+video+compressor"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/gif-to-mp4",
+        "kw": "gif to mp4",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=gif+to+mp4"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/best-ai-ugc-video-generators",
+        "kw": "best ai ugc video generators",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=best+ai+ugc+video+generators"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/best-filmora-alternatives-free-without-watermark",
+        "kw": "best filmora alternatives free without watermark",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=best+filmora+alternatives+free+without+watermark"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/best-google-veo-alternatives",
+        "kw": "best google veo alternatives",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=best+google+veo+alternatives"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/best-heygen-alternatives",
+        "kw": "best heygen alternatives",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=best+heygen+alternatives"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/best-kapwing-alternatives",
+        "kw": "best kapwing alternatives",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=best+kapwing+alternatives"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/best-photo-editing-software-for-beginners",
+        "kw": "best photo editing software for beginners",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=best+photo+editing+software+for+beginners"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/can-you-use-hyperframes-with-claude",
+        "kw": "can you use hyperframes with claude",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=can+you+use+hyperframes+with+claude"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/chatgpt-1980s-photo-prompts",
+        "kw": "chatgpt 1980s photo prompts",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=chatgpt+1980s+photo+prompts"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/edit-text-in-image",
+        "kw": "edit text in image",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=edit+text+in+image"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/faceless-youtube-channel-ideas",
+        "kw": "faceless youtube channel ideas",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=faceless+youtube+channel+ideas"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/family-photo-prompts",
+        "kw": "family photo prompts",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=family+photo+prompts"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/gemini-photo-prompts-for-girls",
+        "kw": "gemini photo prompts for girls",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=gemini+photo+prompts+for+girls"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-change-color-of-object-in-photo-with-ai",
+        "kw": "how to change color of object in photo with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+change+color+of+object+in+photo+with+ai"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-change-photo-background-color-with-ai",
+        "kw": "how to change photo background color with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+change+photo+background+color+with+ai"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-create-an-ad-campaign-in-claude",
+        "kw": "how to create an ad campaign in claude",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+create+an+ad+campaign+in+claude"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-create-consistent-ai-characters-in-chatgpt",
+        "kw": "how to create consistent ai characters in chatgpt",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+create+consistent+ai+characters+in+chatgpt"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-create-consistent-ai-characters-in-claude",
+        "kw": "how to create consistent ai characters in claude",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+create+consistent+ai+characters+in+claude"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-fix-a-pixelated-image-fast-with-ai",
+        "kw": "how to fix a pixelated image fast with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+fix+a+pixelated+image+fast+with+ai"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-fix-lighting-in-a-photo-with-ai",
+        "kw": "how to fix lighting in a photo with ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+fix+lighting+in+a+photo+with+ai"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-make-your-photos-look-professional",
+        "kw": "how to make your photos look professional",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+make+your+photos+look+professional"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-start-a-faceless-youtube-channel",
+        "kw": "how to start a faceless youtube channel",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+start+a+faceless+youtube+channel"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/how-to-use-wan-3-0-in-chatgpt",
+        "kw": "how to use wan 3 0 in chatgpt",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+to+use+wan+3+0+in+chatgpt"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/photo-editing-ideas-without-photoshop",
+        "kw": "photo editing ideas without photoshop",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=photo+editing+ideas+without+photoshop"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/photo-editing-tricks",
+        "kw": "photo editing tricks",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=photo+editing+tricks"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/pollo-ai-vs-artlist",
+        "kw": "pollo ai vs artlist",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pollo+ai+vs+artlist"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/pollo-ai-vs-google-veo",
+        "kw": "pollo ai vs google veo",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pollo+ai+vs+google+veo"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/pollo-ai-vs-heygen",
+        "kw": "pollo ai vs heygen",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pollo+ai+vs+heygen"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/pollo-ai-vs-higgsfield",
+        "kw": "pollo ai vs higgsfield",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pollo+ai+vs+higgsfield"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/pollo-ai-vs-luma-ai",
+        "kw": "pollo ai vs luma ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pollo+ai+vs+luma+ai"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/pollo-ai-vs-pika",
+        "kw": "pollo ai vs pika",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pollo+ai+vs+pika"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/prompt-to-improve-image-quality",
+        "kw": "prompt to improve image quality",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=prompt+to+improve+image+quality"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/real-estate-ai-video-models-test",
+        "kw": "real estate ai video models test",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=real+estate+ai+video+models+test"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/sora-2-in-claude",
+        "kw": "sora 2 in claude",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sora+2+in+claude"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/submagic-vs-captions-ai-vs-pollo-mcp",
+        "kw": "submagic vs captions ai vs pollo mcp",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=submagic+vs+captions+ai+vs+pollo+mcp"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/hub/what-is-image-to-video-ai",
+        "kw": "what is image to video ai",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=what+is+image+to+video+ai"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/im/pebblely",
+        "kw": "pebblely",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pebblely"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/m/magi-2-5",
+        "kw": "magi 2 5",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=magi+2+5"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/mov-compressor",
+        "kw": "mov compressor",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=mov+compressor"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/mp4-compressor",
+        "kw": "mp4 compressor",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=mp4+compressor"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/slow-motion-video",
+        "kw": "slow motion video",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=slow+motion+video"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/speed-up-video",
+        "kw": "speed up video",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=speed+up+video"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/statistics/video-marketing",
+        "kw": "video marketing",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=video+marketing"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/beauty-cosmetics",
+        "kw": "beauty cosmetics",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=beauty+cosmetics"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/architecture-exteriors",
+        "kw": "architecture exteriors",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=architecture+exteriors"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/beauty-close-ups",
+        "kw": "beauty close ups",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=beauty+close+ups"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/detail-close-ups",
+        "kw": "detail close ups",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=detail+close+ups"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/gear-in-action",
+        "kw": "gear in action",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=gear+in+action"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/home-styling",
+        "kw": "home styling",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=home+styling"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/in-hand-shots",
+        "kw": "in hand shots",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=in+hand+shots"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/ingredient-highlights",
+        "kw": "ingredient highlights",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ingredient+highlights"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/interior-views",
+        "kw": "interior views",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=interior+views"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/lifestyle-moments",
+        "kw": "lifestyle moments",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=lifestyle+moments"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/model-try-on",
+        "kw": "model try on",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=model+try+on"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/on-body-close-ups",
+        "kw": "on body close ups",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=on+body+close+ups"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/packshots",
+        "kw": "packshots",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=packshots"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/posters",
+        "kw": "posters",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=posters"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/product-groupings",
+        "kw": "product groupings",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=product+groupings"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/splashing-pouring",
+        "kw": "splashing pouring",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=splashing+pouring"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/still-life",
+        "kw": "still life",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=still+life"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/textures-swatches",
+        "kw": "textures swatches",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=textures+swatches"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ecommerce/vehicle-exterior",
+        "kw": "vehicle exterior",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=vehicle+exterior"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/electronics",
+        "kw": "electronics",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=electronics"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/fashion-commercials",
+        "kw": "fashion commercials",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=fashion+commercials"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/food-beverage",
+        "kw": "food beverage",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=food+beverage"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/jewelry-and-accessories",
+        "kw": "jewelry and accessories",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=jewelry+and+accessories"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ugc-videos/problem-solution",
+        "kw": "problem solution",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=problem+solution"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/templates/ugc-videos/product-benefits",
+        "kw": "product benefits",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=product+benefits"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-compressor",
+        "kw": "video compressor",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=video+compressor"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/2026-or-7",
+        "kw": "2026 or 7",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=2026+or+7"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/climb-into-2027",
+        "kw": "climb into 2027",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=climb+into+2027"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/dawn-of-2027",
+        "kw": "dawn of 2027",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=dawn+of+2027"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/is-2027-safe",
+        "kw": "is 2027 safe",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=is+2027+safe"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/kick-out-2026",
+        "kw": "kick out 2026",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kick+out+2026"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/light-up-2027",
+        "kw": "light up 2027",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=light+up+2027"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/new-year-refresh",
+        "kw": "new year refresh",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=new+year+refresh"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/power-breath",
+        "kw": "power breath",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=power+breath"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/profile-pop-2027",
+        "kw": "profile pop 2027",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=profile+pop+2027"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-effects/turning-to-mist",
+        "kw": "turning to mist",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=turning+to+mist"
+      },
+      {
+        "site": "pollo.ai",
+        "url": "https://pollo.ai/video-trimmer",
+        "kw": "video trimmer",
+        "date": "2026-12-31",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=video+trimmer"
+      },
+      {
         "site": "viggle.ai",
         "url": "https://viggle.ai/templates/living-room-shuffle-dance",
         "kw": "living room shuffle dance",
@@ -5034,11 +6779,11 @@
     "stats": [
       {
         "site": "capcut.com",
-        "count": 28160,
-        "new": 0,
+        "count": 28175,
+        "new": 27,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       },
       {
         "site": "domoai.app",
@@ -5046,23 +6791,23 @@
         "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       },
       {
         "site": "dreamina.capcut.com",
-        "count": 10172,
-        "new": 0,
+        "count": 10280,
+        "new": 108,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       },
       {
         "site": "goenhance.ai",
-        "count": 1415,
-        "new": 0,
+        "count": 1427,
+        "new": 12,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       },
       {
         "site": "kling.ai",
@@ -5070,15 +6815,15 @@
         "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       },
       {
         "site": "magichour.ai",
-        "count": 2115,
-        "new": 0,
+        "count": 2139,
+        "new": 24,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       },
       {
         "site": "media.io",
@@ -5086,23 +6831,23 @@
         "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       },
       {
         "site": "openart.ai",
-        "count": 2031,
-        "new": 0,
+        "count": 2033,
+        "new": 2,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       },
       {
         "site": "pollo.ai",
-        "count": 2302,
-        "new": 0,
+        "count": 2383,
+        "new": 90,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       },
       {
         "site": "viggle.ai",
@@ -5110,7 +6855,7 @@
         "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 09:04"
+        "last_run": "2026-12-31 18:37"
       }
     ]
   },
