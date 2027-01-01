@@ -1,15 +1,22 @@
 {
   "mode": "static",
-  "exported_at": "2026-12-31 18:46",
+  "exported_at": "2027-01-01 13:04",
   "trends": {
-    "latest_date": "2026-12-31",
+    "latest_date": "2027-01-01",
     "dates": [
+      {
+        "date": "2027-01-01",
+        "updated_at": "2027-01-01 12:56",
+        "count": 6,
+        "runs_count": 1,
+        "is_latest": true
+      },
       {
         "date": "2026-12-31",
         "updated_at": "2026-12-31 18:37",
         "count": 30,
         "runs_count": 1,
-        "is_latest": true
+        "is_latest": false
       },
       {
         "date": "2026-12-28",
@@ -37,8 +44,155 @@
     "timeframe": "now 7-d",
     "benchmark": "gpts",
     "seeds_count": 50,
-    "history_count": 154,
+    "history_count": 157,
     "by_date": {
+      "2027-01-01": {
+        "generated_at": "2027-01-01 12:56",
+        "benchmark": "gpts",
+        "winners": [
+          {
+            "term": "walmart near me",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2027-01-01",
+            "seen_days_count": 1,
+            "hotspot_type": "unknown",
+            "baseline_lift": 0.0,
+            "match_stage": "direct",
+            "origin_query": "walmart near me",
+            "seed": "evaluator",
+            "ratio_recent": 73.67,
+            "ratio_avg": 56.08,
+            "retention": 0.682,
+            "score_label": "+300%",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=walmart%20near%20me%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=walmart%20near%20me",
+            "google_url": "https://www.google.com/search?q=walmart%20near%20me"
+          },
+          {
+            "term": "brandenburger tor silvester",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2027-01-01",
+            "seen_days_count": 1,
+            "hotspot_type": "unknown",
+            "baseline_lift": 0.0,
+            "match_stage": "direct",
+            "origin_query": "brandenburger tor silvester",
+            "seed": "sender",
+            "ratio_recent": 19.83,
+            "ratio_avg": 3.22,
+            "retention": 1.0,
+            "score_label": "Breakout",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=brandenburger%20tor%20silvester%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=brandenburger%20tor%20silvester",
+            "google_url": "https://www.google.com/search?q=brandenburger%20tor%20silvester"
+          },
+          {
+            "term": "eyebrow saloon simulator",
+            "aliases": [],
+            "discovery_status": "🔁 第3天在榜",
+            "status_kind": "returning",
+            "first_seen": "2026-12-28",
+            "seen_days_count": 3,
+            "hotspot_type": "unknown",
+            "baseline_lift": 0.0,
+            "match_stage": "direct",
+            "origin_query": "eyebrow saloon simulator",
+            "seed": "simulator",
+            "ratio_recent": 7.61,
+            "ratio_avg": 4.83,
+            "retention": 0.778,
+            "score_label": "Breakout",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=eyebrow%20saloon%20simulator%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=eyebrow%20saloon%20simulator",
+            "google_url": "https://www.google.com/search?q=eyebrow%20saloon%20simulator"
+          },
+          {
+            "term": "website builder",
+            "aliases": [],
+            "discovery_status": "🔁 第2天在榜",
+            "status_kind": "returning",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 2,
+            "hotspot_type": "unknown",
+            "baseline_lift": 0.0,
+            "match_stage": "direct",
+            "origin_query": "website builder",
+            "seed": "scheduler",
+            "ratio_recent": 6.94,
+            "ratio_avg": 6.95,
+            "retention": 0.955,
+            "score_label": "Breakout",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=website%20builder%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=website%20builder",
+            "google_url": "https://www.google.com/search?q=website%20builder"
+          },
+          {
+            "term": "minnesota vikings wide receiver return",
+            "aliases": [],
+            "discovery_status": "🔥 第2天在榜·仍在涨",
+            "status_kind": "rising",
+            "first_seen": "2026-12-31",
+            "seen_days_count": 2,
+            "hotspot_type": "unknown",
+            "baseline_lift": 0.0,
+            "match_stage": "direct",
+            "origin_query": "minnesota vikings wide receiver return",
+            "seed": "receiver",
+            "ratio_recent": 4.7,
+            "ratio_avg": 0.81,
+            "retention": 0.852,
+            "score_label": "Breakout",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=minnesota%20vikings%20wide%20receiver%20return%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=minnesota%20vikings%20wide%20receiver%20return",
+            "google_url": "https://www.google.com/search?q=minnesota%20vikings%20wide%20receiver%20return"
+          },
+          {
+            "term": "portable document format",
+            "aliases": [],
+            "discovery_status": "🆕 今日新发现",
+            "status_kind": "new",
+            "first_seen": "2027-01-01",
+            "seen_days_count": 1,
+            "hotspot_type": "unknown",
+            "baseline_lift": 0.0,
+            "match_stage": "direct",
+            "origin_query": "portable document format",
+            "seed": "format",
+            "ratio_recent": 1.41,
+            "ratio_avg": 0.2,
+            "retention": 1.0,
+            "score_label": "+550%",
+            "samples_hit": 3,
+            "samples_total": 3,
+            "benchmark": "gpts",
+            "trends_url": "https://trends.google.com/explore?date=now%207-d&q=portable%20document%20format%2Cgpts",
+            "trends_90d_url": "https://trends.google.com/explore?date=today%203-m&q=portable%20document%20format",
+            "google_url": "https://www.google.com/search?q=portable%20document%20format"
+          }
+        ],
+        "new_count": 3,
+        "rising_count": 1,
+        "evergreen_filtered": 0
+      },
       "2026-12-31": {
         "generated_at": "2026-12-31 18:37",
         "benchmark": "gpts",
@@ -80,7 +234,7 @@
             "seed": "maker",
             "ratio_recent": 12.82,
             "ratio_avg": 3.67,
-            "retention": 0.764,
+            "retention": 0.76,
             "score_label": "+4,000%",
             "samples_hit": 3,
             "samples_total": 3,
@@ -126,7 +280,7 @@
             "seed": "calculator",
             "ratio_recent": 8.71,
             "ratio_avg": 5.37,
-            "retention": 0.951,
+            "retention": 0.95,
             "score_label": "+3,450%",
             "samples_hit": 2,
             "samples_total": 3,
@@ -149,7 +303,7 @@
             "seed": "simulator",
             "ratio_recent": 7.28,
             "ratio_avg": 3.95,
-            "retention": 0.754,
+            "retention": 0.75,
             "score_label": "Breakout",
             "samples_hit": 3,
             "samples_total": 3,
@@ -195,7 +349,7 @@
             "seed": "simulator",
             "ratio_recent": 4.68,
             "ratio_avg": 2.48,
-            "retention": 0.806,
+            "retention": 0.81,
             "score_label": "Breakout",
             "samples_hit": 3,
             "samples_total": 3,
@@ -310,7 +464,7 @@
             "seed": "maker",
             "ratio_recent": 3.84,
             "ratio_avg": 0.75,
-            "retention": 0.811,
+            "retention": 0.81,
             "score_label": "+2,450%",
             "samples_hit": 3,
             "samples_total": 3,
@@ -333,7 +487,7 @@
             "seed": "maker",
             "ratio_recent": 3.67,
             "ratio_avg": 0.7,
-            "retention": 0.827,
+            "retention": 0.83,
             "score_label": "Breakout",
             "samples_hit": 3,
             "samples_total": 3,
@@ -402,7 +556,7 @@
             "seed": "simulator",
             "ratio_recent": 2.56,
             "ratio_avg": 1.64,
-            "retention": 0.664,
+            "retention": 0.66,
             "score_label": "Breakout",
             "samples_hit": 3,
             "samples_total": 3,
@@ -471,7 +625,7 @@
             "seed": "manager",
             "ratio_recent": 2.2,
             "ratio_avg": 0.77,
-            "retention": 0.674,
+            "retention": 0.67,
             "score_label": "+750%",
             "samples_hit": 3,
             "samples_total": 3,
@@ -632,7 +786,7 @@
             "seed": "template",
             "ratio_recent": 1.34,
             "ratio_avg": 1.14,
-            "retention": 0.879,
+            "retention": 0.88,
             "score_label": "+2,000%",
             "samples_hit": 2,
             "samples_total": 3,
@@ -678,7 +832,7 @@
             "seed": "planner",
             "ratio_recent": 1.13,
             "ratio_avg": 0.98,
-            "retention": 0.773,
+            "retention": 0.77,
             "score_label": "+200%",
             "samples_hit": 3,
             "samples_total": 3,
@@ -701,7 +855,7 @@
             "seed": "downloader",
             "ratio_recent": 1.06,
             "ratio_avg": 0.98,
-            "retention": 0.984,
+            "retention": 0.98,
             "score_label": "+50%",
             "samples_hit": 3,
             "samples_total": 3,
@@ -736,7 +890,7 @@
         ],
         "new_count": 26,
         "rising_count": 2,
-        "evergreen_filtered": 62
+        "evergreen_filtered": 0
       },
       "2026-12-28": {
         "generated_at": "2026-12-28 02:40",
@@ -3954,13 +4108,1126 @@
     }
   },
   "sitemap": {
-    "last_run": "2026-12-31 18:37",
+    "last_run": "2027-01-01 12:56",
     "sites_count": 10,
     "sites_total_configured": 10,
     "ok_sites": 10,
     "err_sites": 0,
-    "total_seen": 56250,
+    "total_seen": 56409,
     "rows": [
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/capcut-heart-combining-template",
+        "kw": "capcut heart combining template",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=capcut+heart+combining+template"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/ezimage-ai",
+        "kw": "ezimage ai",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ezimage+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-image/heart-in-eye-ai-trend",
+        "kw": "heart in eye ai trend",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=heart+in+eye+ai+trend"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/big-keiona-thumpin-ai-rap-trend",
+        "kw": "big keiona thumpin ai rap trend",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=big+keiona+thumpin+ai+rap+trend"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/charva-essentials-ai-trend",
+        "kw": "charva essentials ai trend",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=charva+essentials+ai+trend"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/el-silbon-on-sur-ron",
+        "kw": "el silbon on sur ron",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=el+silbon+on+sur+ron"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/google-maps-timeline-video-prompt",
+        "kw": "google maps timeline video prompt",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=google+maps+timeline+video+prompt"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/korktuk-ai-trend",
+        "kw": "korktuk ai trend",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=korktuk+ai+trend"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/ai-video/zedking-ai",
+        "kw": "zedking ai",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=zedking+ai"
+      },
+      {
+        "site": "dreamina.capcut.com",
+        "url": "https://dreamina.capcut.com/seedance/seedance-3-0",
+        "kw": "seedance 3 0",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=seedance+3+0"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/blog/pixai-alternatives",
+        "kw": "pixai alternatives",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pixai+alternatives"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/photo-effects/couple-mirror-selfie-poses",
+        "kw": "couple mirror selfie poses",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=couple+mirror+selfie+poses"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/photo-effects/dreamy-glow-filter",
+        "kw": "dreamy glow filter",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=dreamy+glow+filter"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/photo-effects/elevator-ai-photo",
+        "kw": "elevator ai photo",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=elevator+ai+photo"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/photo-effects/gemini-mother-and-daughter",
+        "kw": "gemini mother and daughter",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=gemini+mother+and+daughter"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/photo-effects/nose-shape-analyzer",
+        "kw": "nose shape analyzer",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=nose+shape+analyzer"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/photo-effects/rain-ai-effect",
+        "kw": "rain ai effect",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=rain+ai+effect"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/photo-effects/sky-replacement-ai",
+        "kw": "sky replacement ai",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sky+replacement+ai"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/photo-effects/werewolf-selfie",
+        "kw": "werewolf selfie",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=werewolf+selfie"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/ai-abandoned-video",
+        "kw": "ai abandoned video",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+abandoned+video"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/ai-fashion-show-front-row",
+        "kw": "ai fashion show front row",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+fashion+show+front+row"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/ai-horse-race-filter",
+        "kw": "ai horse race filter",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+horse+race+filter"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/ai-walking-video-generator",
+        "kw": "ai walking video generator",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+walking+video+generator"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/bloom-magic",
+        "kw": "bloom magic",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=bloom+magic"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/celebrity-arrival",
+        "kw": "celebrity arrival",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=celebrity+arrival"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/flour-bowl-prank",
+        "kw": "flour bowl prank",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=flour+bowl+prank"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/flyboard-couple",
+        "kw": "flyboard couple",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=flyboard+couple"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/hunger-games-faces-in-the-sky",
+        "kw": "hunger games faces in the sky",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=hunger+games+faces+in+the+sky"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/penguin-ai-video",
+        "kw": "penguin ai video",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=penguin+ai+video"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/raven-transition",
+        "kw": "raven transition",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=raven+transition"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-effects/sob-x-rbe-freestyle",
+        "kw": "sob x rbe freestyle",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sob+x+rbe+freestyle"
+      },
+      {
+        "site": "goenhance.ai",
+        "url": "https://www.goenhance.ai/video-overlays",
+        "kw": "video overlays",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=video+overlays"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/akool",
+        "kw": "akool",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=akool"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/creatify",
+        "kw": "creatify",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=creatify"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/descript",
+        "kw": "descript",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=descript"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/elevenlabs",
+        "kw": "elevenlabs",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=elevenlabs"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/fliki",
+        "kw": "fliki",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=fliki"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/kapwing",
+        "kw": "kapwing",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kapwing"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/opus-clip",
+        "kw": "opus clip",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=opus+clip"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/sora",
+        "kw": "sora",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sora"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/submagic",
+        "kw": "submagic",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=submagic"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/suno",
+        "kw": "suno",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=suno"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/synthesia",
+        "kw": "synthesia",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=synthesia"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/alternatives/topaz-video",
+        "kw": "topaz video",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=topaz+video"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/compare/happywan-vs-wan-3-0",
+        "kw": "happywan vs wan 3 0",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=happywan+vs+wan+3+0"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/compare/kling-3-0-vs-ltx-2-5",
+        "kw": "kling 3 0 vs ltx 2 5",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kling+3+0+vs+ltx+2+5"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/compare/kling-3-0-vs-seedance-2-0",
+        "kw": "kling 3 0 vs seedance 2 0",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kling+3+0+vs+seedance+2+0"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/compare/seedance-2-0-vs-ltx-2-5",
+        "kw": "seedance 2 0 vs ltx 2 5",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=seedance+2+0+vs+ltx+2+5"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/compare/seedance-2-0-vs-minimax-h3",
+        "kw": "seedance 2 0 vs minimax h3",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=seedance+2+0+vs+minimax+h3"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/models/flux-3-klein",
+        "kw": "flux 3 klein",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=flux+3+klein"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/models/happywan",
+        "kw": "happywan",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=happywan"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/models/kling-4-5-preview",
+        "kw": "kling 4 5 preview",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kling+4+5+preview"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/models/nano-banana-3",
+        "kw": "nano banana 3",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=nano+banana+3"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/models/sync-3",
+        "kw": "sync 3",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sync+3"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/adventure",
+        "kw": "adventure",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=adventure"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/album-art",
+        "kw": "album art",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=album+art"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/animals",
+        "kw": "animals",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=animals"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/art",
+        "kw": "art",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=art"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/basketball",
+        "kw": "basketball",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=basketball"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/beach",
+        "kw": "beach",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=beach"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/birthday",
+        "kw": "birthday",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=birthday"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/cinematic",
+        "kw": "cinematic",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=cinematic"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/classic-film",
+        "kw": "classic film",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=classic+film"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/comedy",
+        "kw": "comedy",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=comedy"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/cosplay",
+        "kw": "cosplay",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=cosplay"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/costumes",
+        "kw": "costumes",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=costumes"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/couple",
+        "kw": "couple",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=couple"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/cyberpunk",
+        "kw": "cyberpunk",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=cyberpunk"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/fantasy",
+        "kw": "fantasy",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=fantasy"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/fashion",
+        "kw": "fashion",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=fashion"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/food",
+        "kw": "food",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=food"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/graphic-design",
+        "kw": "graphic design",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=graphic+design"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/hair",
+        "kw": "hair",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=hair"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/holiday",
+        "kw": "holiday",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=holiday"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/home-design",
+        "kw": "home design",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=home+design"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/horror",
+        "kw": "horror",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=horror"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/hug",
+        "kw": "hug",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=hug"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/kiss",
+        "kw": "kiss",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kiss"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/kling-4-0",
+        "kw": "kling 4 0",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kling+4+0"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/kling-4-5-preview",
+        "kw": "kling 4 5 preview",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kling+4+5+preview"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/landscapes",
+        "kw": "landscapes",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=landscapes"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/lighting",
+        "kw": "lighting",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=lighting"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/makeup",
+        "kw": "makeup",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=makeup"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/marketing",
+        "kw": "marketing",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=marketing"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/music",
+        "kw": "music",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=music"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/nano-banana-3",
+        "kw": "nano banana 3",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=nano+banana+3"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/new-year",
+        "kw": "new year",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=new+year"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/oil-painting",
+        "kw": "oil painting",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=oil+painting"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/outfit",
+        "kw": "outfit",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=outfit"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/painting",
+        "kw": "painting",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=painting"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/pets",
+        "kw": "pets",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=pets"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/photoshoot",
+        "kw": "photoshoot",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=photoshoot"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/portraits",
+        "kw": "portraits",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=portraits"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/poster",
+        "kw": "poster",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=poster"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/product-photos",
+        "kw": "product photos",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=product+photos"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/qwen-image-2-1",
+        "kw": "qwen image 2 1",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=qwen+image+2+1"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/reactions",
+        "kw": "reactions",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=reactions"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/romance",
+        "kw": "romance",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=romance"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/sci-fi",
+        "kw": "sci fi",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sci+fi"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/silent-comedy",
+        "kw": "silent comedy",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=silent+comedy"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/sketch",
+        "kw": "sketch",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sketch"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/soccer",
+        "kw": "soccer",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=soccer"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/spanish",
+        "kw": "spanish",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=spanish"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/superhero",
+        "kw": "superhero",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=superhero"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/talking-heads",
+        "kw": "talking heads",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=talking+heads"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/time-travel",
+        "kw": "time travel",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=time+travel"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/tv-show",
+        "kw": "tv show",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=tv+show"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/templates/wedding",
+        "kw": "wedding",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=wedding"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/1990s-camera-portrait",
+        "kw": "1990s camera portrait",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=1990s+camera+portrait"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/adaptive-aspect-ratio",
+        "kw": "adaptive aspect ratio",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=adaptive+aspect+ratio"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/ai-character-sheet-generator",
+        "kw": "ai character sheet generator",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+character+sheet+generator"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/ai-magazine-layout-generator",
+        "kw": "ai magazine layout generator",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+magazine+layout+generator"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/ai-movie-poster-generator",
+        "kw": "ai movie poster generator",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=ai+movie+poster+generator"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/background-music-generator",
+        "kw": "background music generator",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=background+music+generator"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/beat-maker",
+        "kw": "beat maker",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=beat+maker"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/character-in-capsule",
+        "kw": "character in capsule",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=character+in+capsule"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/classic-bw-portrait",
+        "kw": "classic bw portrait",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=classic+bw+portrait"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/component-extraction",
+        "kw": "component extraction",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=component+extraction"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/crt-boot-screen",
+        "kw": "crt boot screen",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=crt+boot+screen"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/custom-claw-machine",
+        "kw": "custom claw machine",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=custom+claw+machine"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/desert-sunset-dunes",
+        "kw": "desert sunset dunes",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=desert+sunset+dunes"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/durga-puja-90s-cinematic",
+        "kw": "durga puja 90s cinematic",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=durga+puja+90s+cinematic"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/emotional-film-photography",
+        "kw": "emotional film photography",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=emotional+film+photography"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/fighting-game-interface-creation",
+        "kw": "fighting game interface creation",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=fighting+game+interface+creation"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/forest-path-dawn",
+        "kw": "forest path dawn",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=forest+path+dawn"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/generate-miniature-scene-from-image",
+        "kw": "generate miniature scene from image",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=generate+miniature+scene+from+image"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/hairstyle-short-hair",
+        "kw": "hairstyle short hair",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=hairstyle+short+hair"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/halloween-costume-filter",
+        "kw": "halloween costume filter",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=halloween+costume+filter"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/how-engineers-see-san-francisco-bridge",
+        "kw": "how engineers see san francisco bridge",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=how+engineers+see+san+francisco+bridge"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/id-photo-background-remover",
+        "kw": "id photo background remover",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=id+photo+background+remover"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/illustration-to-cosplay",
+        "kw": "illustration to cosplay",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=illustration+to+cosplay"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/kodak-portra-style",
+        "kw": "kodak portra style",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kodak+portra+style"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/lofi-music-generator",
+        "kw": "lofi music generator",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=lofi+music+generator"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/make-reference-image-object-transparent",
+        "kw": "make reference image object transparent",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=make+reference+image+object+transparent"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/map-to-ground-view-generator",
+        "kw": "map to ground view generator",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=map+to+ground+view+generator"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/map-to-top-down-view-generator",
+        "kw": "map to top down view generator",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=map+to+top+down+view+generator"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/memory-palace-vocabulary",
+        "kw": "memory palace vocabulary",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=memory+palace+vocabulary"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/modify-character-actions",
+        "kw": "modify character actions",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=modify+character+actions"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/motion-to-sports-scenes",
+        "kw": "motion to sports scenes",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=motion+to+sports+scenes"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/museum-candid-shot",
+        "kw": "museum candid shot",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=museum+candid+shot"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/natural-outdoor-scene-match",
+        "kw": "natural outdoor scene match",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=natural+outdoor+scene+match"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/photos-of-yourself-in-different-eras",
+        "kw": "photos of yourself in different eras",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=photos+of+yourself+in+different+eras"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/reflective-tabletop-hero",
+        "kw": "reflective tabletop hero",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=reflective+tabletop+hero"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/reset-camera-parameters",
+        "kw": "reset camera parameters",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=reset+camera+parameters"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/rpg-character-status-ui",
+        "kw": "rpg character status ui",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=rpg+character+status+ui"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/seasonal-variant-packshot",
+        "kw": "seasonal variant packshot",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=seasonal+variant+packshot"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/selfie-bobblehead",
+        "kw": "selfie bobblehead",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=selfie+bobblehead"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/smart-zoom-tool",
+        "kw": "smart zoom tool",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=smart+zoom+tool"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/store-menu-translation",
+        "kw": "store menu translation",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=store+menu+translation"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/sunset",
+        "kw": "sunset",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=sunset"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/top-down-medium-shot",
+        "kw": "top down medium shot",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=top+down+medium+shot"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/turn-everyday-object-into-a-character",
+        "kw": "turn everyday object into a character",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=turn+everyday+object+into+a+character"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/underwater-pool-shot",
+        "kw": "underwater pool shot",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=underwater+pool+shot"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/viral-thumbnail",
+        "kw": "viral thumbnail",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=viral+thumbnail"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/voxel-converter",
+        "kw": "voxel converter",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=voxel+converter"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/weather-transformation",
+        "kw": "weather transformation",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=weather+transformation"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/winter",
+        "kw": "winter",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=winter"
+      },
+      {
+        "site": "magichour.ai",
+        "url": "https://magichour.ai/tools/y2k-ghostface-picture",
+        "kw": "y2k ghostface picture",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=y2k+ghostface+picture"
+      },
+      {
+        "site": "openart.ai",
+        "url": "https://openart.ai/programs/kling-animation-challenge/",
+        "kw": "kling animation challenge",
+        "date": "2027-01-01",
+        "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&q=kling+animation+challenge"
+      },
       {
         "site": "capcut.com",
         "url": "https://www.capcut.com/resource/add-text-to-speech-to-screen-recording",
@@ -6780,10 +8047,10 @@
       {
         "site": "capcut.com",
         "count": 28175,
-        "new": 27,
+        "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       },
       {
         "site": "domoai.app",
@@ -6791,23 +8058,23 @@
         "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       },
       {
         "site": "dreamina.capcut.com",
-        "count": 10280,
-        "new": 108,
+        "count": 10290,
+        "new": 10,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       },
       {
         "site": "goenhance.ai",
-        "count": 1427,
-        "new": 12,
+        "count": 1448,
+        "new": 22,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       },
       {
         "site": "kling.ai",
@@ -6815,15 +8082,15 @@
         "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       },
       {
         "site": "magichour.ai",
-        "count": 2139,
-        "new": 24,
+        "count": 2265,
+        "new": 126,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       },
       {
         "site": "media.io",
@@ -6831,23 +8098,23 @@
         "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       },
       {
         "site": "openart.ai",
-        "count": 2033,
-        "new": 2,
+        "count": 2034,
+        "new": 1,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       },
       {
         "site": "pollo.ai",
         "count": 2383,
-        "new": 90,
+        "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       },
       {
         "site": "viggle.ai",
@@ -6855,7 +8122,7 @@
         "new": 0,
         "status": "ok",
         "error": "",
-        "last_run": "2026-12-31 18:37"
+        "last_run": "2027-01-01 12:56"
       }
     ]
   },
